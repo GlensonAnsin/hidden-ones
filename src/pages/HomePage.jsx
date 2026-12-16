@@ -1,37 +1,38 @@
 import { useState } from 'react'
-import Background from '../features/home/Background'
-import Navbar from '../components/Navbar/Navbar'
-import PageTitle from '../components/PageTitle/PageTitle'
-import SkipLink from '../components/SkipLink/SkipLink'
+import PageLayout from '../components/PageLayout/PageLayout'
 import Hero from '../features/home/Hero'
-import ScrollToTop from '../components/ScrollToTop/ScrollToTop'
 import { slides } from '../features/home/slides'
 import { useSlideshow } from '../features/home/useSlideshow'
 
 const SLIDE_INTERVAL_MS = 10000
 
 const HomePage = () => {
-  const [slideIndex, setSlideIndex] = useSlideshow(slides.length, SLIDE_INTERVAL_MS)
   const [isVideoPlaying, setIsVideoPlaying] = useState(false)
+  const [isHovered, setIsHovered] = useState(false)
+  const [hasFocus, setHasFocus] = useState(false)
+  const [slideIndex, setSlideIndex] = useSlideshow(slides.length, SLIDE_INTERVAL_MS, {
+    paused: isHovered || hasFocus || isVideoPlaying,
+  })
+
+  const handleBlur = (event) => {
+    if (!event.currentTarget.contains(event.relatedTarget)) setHasFocus(false)
+  }
 
   return (
-    <div>
-      <PageTitle description="Games, assassins and news from the Assassin's Creed universe." />
-      <SkipLink />
-      <ScrollToTop />
-      <Background image={slides[slideIndex].image} isVideoPlaying={isVideoPlaying} />
-      <Navbar />
-      <main id="main" tabIndex={-1}>
-        <Hero
-          slide={slides[slideIndex]}
-          slideCount={slides.length}
-          activeIndex={slideIndex}
-          onSelectSlide={setSlideIndex}
-          isVideoPlaying={isVideoPlaying}
-          onTogglePlay={() => setIsVideoPlaying((playing) => !playing)}
-        />
-      </main>
-    </div>
+    <PageLayout description="Games, assassins and news from the Assassin's Creed universe.">
+      <Hero
+        slide={slides[slideIndex]}
+        slideCount={slides.length}
+        activeIndex={slideIndex}
+        onSelectSlide={setSlideIndex}
+        isVideoPlaying={isVideoPlaying}
+        onTogglePlay={() => setIsVideoPlaying((playing) => !playing)}
+        onPointerEnter={() => setIsHovered(true)}
+        onPointerLeave={() => setIsHovered(false)}
+        onFocus={() => setHasFocus(true)}
+        onBlur={handleBlur}
+      />
+    </PageLayout>
   )
 }
 

@@ -1,0 +1,46 @@
+.background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.image,
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image {
+  opacity: 0;
+  transition: opacity 800ms ease-in-out;
+}
+
+.visible {
+  opacity: 1;
+}
+
+.video {
+  animation: fade-in 800ms ease-in-out;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgb(14 15 17 / 0.92) 0%, rgb(14 15 17 / 0.55) 45%, rgb(14 15 17 / 0.35) 100%),
+    linear-gradient(to right, rgb(14 15 17 / 0.55), transparent 70%);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
