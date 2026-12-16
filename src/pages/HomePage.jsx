@@ -22,14 +22,14 @@ const HomePage = () => {
       <Background image={slides[slideIndex].image} isVideoPlaying={isVideoPlaying} />
       <Navbar />
       <main id="main" tabIndex={-1}>
-      <Hero
-        slide={slides[slideIndex]}
-        slideCount={slides.length}
-        activeIndex={slideIndex}
-        onSelectSlide={setSlideIndex}
-        isVideoPlaying={isVideoPlaying}
-        onTogglePlay={() => setIsVideoPlaying((playing) => !playing)}
-      />
+        <Hero
+          slide={slides[slideIndex]}
+          slideCount={slides.length}
+          activeIndex={slideIndex}
+          onSelectSlide={setSlideIndex}
+          isVideoPlaying={isVideoPlaying}
+          onTogglePlay={() => setIsVideoPlaying((playing) => !playing)}
+        />
       </main>
     </div>
   )

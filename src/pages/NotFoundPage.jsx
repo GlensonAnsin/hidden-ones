@@ -3,7 +3,7 @@ import PageLayout from '../components/PageLayout/PageLayout'
 import styles from './NotFoundPage.module.css'
 
 const NotFoundPage = () => (
-  <PageLayout title="Page not found" description="This page does not exist.">
+  <PageLayout title="Page not found" description="This page could not be found.">
     <section className={styles.notFound}>
       <p className={styles.code}>404</p>
       <h1>Page not found</h1>
