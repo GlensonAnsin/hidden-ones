@@ -7,7 +7,7 @@ const AssassinDetailPage = () => {
   const { slug } = useParams()
   const assassin = getAssassinBySlug(slug)
   if (!assassin) return <NotFoundPage />
-  return <AssassinDetail assassin={assassin} />
+  return <AssassinDetail key={assassin.slug} assassin={assassin} />
 }
 
 export default AssassinDetailPage

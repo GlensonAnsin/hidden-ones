@@ -1,33 +1,66 @@
-import './assassinDetail.css'
+import { useMemo } from 'react'
 import PageLayout from '../../components/PageLayout/PageLayout'
-import BackButton from '../../components/BackButton/BackButton'
+import Breadcrumbs from '../../components/Breadcrumbs/Breadcrumbs'
+import DetailHero from '../../components/DetailHero/DetailHero'
+import SectionNav from '../../components/SectionNav/SectionNav'
+import ContentSection from '../../components/ContentSection/ContentSection'
 import ContentBlocks from '../../components/ContentBlocks/ContentBlocks'
+import { getHeadings } from '../../components/ContentBlocks/headings'
+import PrevNext from '../../components/PrevNext/PrevNext'
+import { useScrollSpy } from '../../hooks/useScrollSpy'
+import { assassins } from './data'
+import styles from './AssassinDetail.module.css'
 
-const AssassinDetail = ({ assassin }) => (
-  <PageLayout title={assassin.name} description={`Biography of ${assassin.name}, from the Assassin's Creed universe.`}>
-    <div className="assassins-container">
-      <BackButton to="/assassins" />
-      <div className="assassin-poster-detail-container">
-        <div className="assassin-poster-container">
-          <img className="assassin-poster" src={assassin.poster} alt={assassin.name} />
-        </div>
-        <div className="assassin-details-container">
-          <h2>{assassin.name}</h2>
-          <br />
-          <h4>{`Born: ${assassin.born}`}</h4>
-          <h4>{`Died: ${assassin.died}`}</h4>
-          <h4>{`Affiliation: ${assassin.affiliation}`}</h4>
-          <h4>{`Rank: ${assassin.rank}`}</h4>
+const withStory = assassins.filter((assassin) => assassin.hasDetail)
+const toLink = ({ slug, name }) => ({ slug, title: name })
+
+const AssassinDetail = ({ assassin }) => {
+  const headings = useMemo(() => getHeadings(assassin.biography), [assassin])
+  const headingIds = useMemo(
+    () => Object.fromEntries(headings.map(({ blockIndex, id }) => [blockIndex, id])),
+    [headings],
+  )
+  const ids = useMemo(() => headings.map(({ id }) => id), [headings])
+  const activeId = useScrollSpy(ids)
+
+  const hasNav = headings.length > 1
+
+  const position = withStory.findIndex((item) => item.slug === assassin.slug)
+  const prev = withStory[position - 1]
+  const next = withStory[position + 1]
+
+  return (
+    <PageLayout title={assassin.name} description={`Biography of ${assassin.name}, from the Assassin's Creed universe.`}>
+      <div className={styles.page}>
+        <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Assassins', to: '/assassins' }, { label: assassin.name }]} />
+        <DetailHero
+          image={assassin.poster}
+          alt={`Portrait of ${assassin.name}`}
+          title={assassin.name}
+          eyebrow="Assassin"
+          facts={[
+            { label: 'Born', value: assassin.born },
+            { label: 'Died', value: assassin.died },
+            { label: 'Affiliation', value: assassin.affiliation },
+            { label: 'Rank', value: assassin.rank },
+          ]}
+        />
+        <div className={hasNav ? styles.layout : styles.single}>
+          {hasNav && <SectionNav sections={headings} activeId={activeId} />}
+          <div className={styles.sections}>
+            <ContentSection id="biography" title="Biography">
+              <ContentBlocks blocks={assassin.biography} headingIds={headingIds} />
+            </ContentSection>
+            <PrevNext
+              prev={prev && toLink(prev)}
+              next={next && toLink(next)}
+              basePath="/assassins"
+            />
+          </div>
         </div>
       </div>
-      <br />
-      <div className="biography-container">
-        <h3>Biography</h3>
-        <ContentBlocks blocks={assassin.biography} />
-      </div>
-      <br />
-    </div>
-  </PageLayout>
-)
+    </PageLayout>
+  )
+}
 
 export default AssassinDetail

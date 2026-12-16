@@ -1,0 +1,75 @@
+.ratings {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--reading-width);
+}
+
+.message {
+  color: var(--color-text-muted);
+}
+
+.total {
+  color: var(--color-text-muted);
+}
+
+.total b {
+  color: var(--color-text);
+}
+
+.rows {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr 3rem;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--step--1);
+}
+
+.row:has(.skeleton) {
+  grid-template-columns: 6.5rem 1fr;
+}
+
+.track {
+  display: block;
+  block-size: 0.75rem;
+  overflow: hidden;
+  background: var(--color-surface-2);
+  border-radius: 999px;
+}
+
+.fill {
+  display: block;
+  block-size: 100%;
+  background: var(--color-accent);
+  border-radius: inherit;
+}
+
+.value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-surface-2) 25%, var(--color-border) 50%, var(--color-surface-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+.totalSkeleton {
+  display: block;
+  inline-size: 10rem;
+  block-size: 1rem;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
