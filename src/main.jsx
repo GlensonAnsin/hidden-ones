@@ -17,7 +17,7 @@ import Ac2 from './Components/Webpages/AcGames/GameDetails/Ac2.jsx'
 import AcBH from './Components/Webpages/AcGames/GameDetails/AcBH.jsx'
 import AcRev from './Components/Webpages/AcGames/GameDetails/AcRev.jsx'
 import Ac3 from './Components/Webpages/AcGames/GameDetails/Ac3.jsx'
-import AcLib from './Components/Webpages/AcGames/GameDetails/AcLib.jsx'
+import AcLiberation from './Components/Webpages/AcGames/GameDetails/AcLiberation.jsx'
 import AcBF from './Components/Webpages/AcGames/GameDetails/AcBF.jsx'
 import AcFC from './Components/Webpages/AcGames/GameDetails/AcFC.jsx'
 import AcRogue from './Components/Webpages/AcGames/GameDetails/AcRogue.jsx'
@@ -96,7 +96,7 @@ const router = createBrowserRouter([
   },
   {
     path: '/acgames/assassins-creed-liberation',
-    element: <AcLib />
+    element: <AcLiberation />
   },
   {
     path: '/acgames/assassins-creed-black-flag',
