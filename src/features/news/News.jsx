@@ -12,7 +12,7 @@ const News = () => {
   if (error) return <div>{`Error: ${error.message}`}</div>
 
   return (
-    <PageLayout>
+    <PageLayout title="News" description="The latest news and announcements from the Assassin's Creed world.">
       <div className="ac-news">
         <div className="header-container">
           <h1>Stay Updated with the Latest News</h1>

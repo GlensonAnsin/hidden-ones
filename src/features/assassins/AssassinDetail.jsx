@@ -4,7 +4,7 @@ import BackButton from '../../components/BackButton/BackButton'
 import ContentBlocks from '../../components/ContentBlocks/ContentBlocks'
 
 const AssassinDetail = ({ assassin }) => (
-  <PageLayout>
+  <PageLayout title={assassin.name} description={`Biography of ${assassin.name}, from the Assassin's Creed universe.`}>
     <div className="assassins-container">
       <BackButton to="/assassins" />
       <div className="assassin-poster-detail-container">

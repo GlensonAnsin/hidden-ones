@@ -3,7 +3,7 @@ import PageLayout from '../../components/PageLayout/PageLayout'
 import GameCard from './GameCard'
 
 const GamesList = ({ games }) => (
-  <PageLayout>
+  <PageLayout title="AC Games" description="Every Assassin's Creed game, with plot, setting, gameplay and reception.">
     <div className="ac-games">
       <div className="header-container">
         <h1>Explore the <span>Assassin&apos;s Creed</span> Series</h1>

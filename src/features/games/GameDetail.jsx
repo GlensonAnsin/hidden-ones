@@ -28,7 +28,7 @@ const GameDetail = ({ game }) => {
   const hasRatings = Boolean(game.rawgId)
 
   return (
-    <PageLayout>
+    <PageLayout title={game.title} description={`${game.title}: plot, setting, gameplay, themes and reception.`}>
       <div className="container">
         <BackButton to="/acgames" />
         <div className="poster-detail-container">

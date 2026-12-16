@@ -3,7 +3,7 @@ import PageLayout from '../../components/PageLayout/PageLayout'
 import AssassinCard from './AssassinCard'
 
 const AssassinsList = ({ assassins }) => (
-  <PageLayout>
+  <PageLayout title="Assassins" description="Meet the assassins of the Assassin's Creed series and read their stories.">
     <div className="assassins">
       <div className="header-container">
         <h1>Meet the Icons of <span>Assassin&apos;s Creed</span></h1>

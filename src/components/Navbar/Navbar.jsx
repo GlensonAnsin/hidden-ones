@@ -1,18 +1,61 @@
-import './Navbar.css'
-import { Link } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
+import styles from './Navbar.module.css'
+
+const links = [
+  { to: '/', label: 'Home' },
+  { to: '/acgames', label: 'AC Games' },
+  { to: '/assassins', label: 'Assassins' },
+  { to: '/news', label: 'News' },
+  { to: '/contactdev', label: 'Contact' },
+]
 
 const Navbar = () => {
+  const [open, setOpen] = useState(false)
+  const toggleRef = useRef(null)
+
+  useEffect(() => {
+    if (!open) return undefined
+    const onKey = (event) => {
+      if (event.key === 'Escape') {
+        setOpen(false)
+        toggleRef.current?.focus()
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [open])
+
   return (
-    <div className='nav'>
-      <div className="nav-logo"><Link to='/'>Hidden <span>Ones</span></Link></div>
-      <ul className="nav-menu">
-        <li><Link className='nav-link' to='/'>Home</Link></li>
-        <li><Link className='nav-link' to='/acgames'>AC Games</Link></li>
-        <li><Link className='nav-link' to='/assassins'>Assassins</Link></li>
-        <li><Link className='nav-link' to='/news'>News</Link></li>
-        <li><Link className='nav-link' to='/contactdev'>Contact Developer</Link></li>
-      </ul>
-    </div>
+    <header className={styles.header}>
+      <div className={styles.bar}>
+        <Link to="/" className={styles.logo} onClick={() => setOpen(false)}>
+          Hidden <span>Ones</span>
+        </Link>
+        <button
+          ref={toggleRef}
+          type="button"
+          className={styles.toggle}
+          aria-expanded={open}
+          aria-controls="site-menu"
+          aria-label="Menu"
+          onClick={() => setOpen(!open)}
+        >
+          <span className={styles.burger} aria-hidden="true" />
+        </button>
+        <nav aria-label="Main">
+          <ul id="site-menu" className={styles.menu} data-open={open}>
+            {links.map(({ to, label }) => (
+              <li key={to}>
+                <NavLink to={to} end={to === '/'} className={styles.link} onClick={() => setOpen(false)}>
+                  {label}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
   )
 }
 
