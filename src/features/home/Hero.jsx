@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link } from 'react-router-dom'
 import Background from './Background'
 import styles from './Hero.module.css'
 

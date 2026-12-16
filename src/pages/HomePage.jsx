@@ -29,7 +29,7 @@ const HomePage = () => {
         onTogglePlay={() => setIsVideoPlaying((playing) => !playing)}
         onPointerEnter={() => setIsHovered(true)}
         onPointerLeave={() => setIsHovered(false)}
-        onFocus={() => setHasFocus(true)}
+        onFocus={(event) => event.target.matches(':focus-visible') && setHasFocus(true)}
         onBlur={handleBlur}
       />
     </PageLayout>

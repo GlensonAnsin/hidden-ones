@@ -1,4 +1,5 @@
 import { RootLayout, ProgressBar } from '../components/RouteProgress/RouteProgress'
+import ErrorPage from '../pages/ErrorPage'
 import NotFoundPage from '../pages/NotFoundPage'
 
 const page = (load) => () => load().then((m) => ({ Component: m.default }))
@@ -7,6 +8,7 @@ export const routes = [
   {
     element: <RootLayout />,
     HydrateFallback: ProgressBar,
+    errorElement: <ErrorPage />,
     children: [
       { path: '/', lazy: page(() => import('../pages/HomePage')) },
       { path: '/acgames', lazy: page(() => import('../pages/GamesPage')) },
