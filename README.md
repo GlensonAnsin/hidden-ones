@@ -21,6 +21,8 @@ npm run dev
 
 - `VITE_RAWG_API_KEY`: game ratings from [RAWG](https://rawg.io/apidocs)
 - `VITE_NEWS_API_KEY`: articles from [NewsAPI](https://newsapi.org)
+- `VITE_CONTACT_EMAIL`: optional, email address shown on the Contact page
+- `VITE_CONTACT_GITHUB`: optional, GitHub username or profile URL shown on the Contact page
 
 Vite exposes these to the browser, so treat them as public and use restricted keys.
 
