@@ -18,7 +18,7 @@ const ArticleCard = ({ article }) => {
   return (
     <li className={styles.card}>
       {article.urlToImage ? (
-        <img className={styles.image} src={article.urlToImage} alt="" loading="lazy" />
+        <img className={styles.image} src={article.urlToImage} alt="" loading="lazy" decoding="async" />
       ) : (
         <div className={styles.image} aria-hidden="true" />
       )}

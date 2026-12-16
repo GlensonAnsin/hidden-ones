@@ -1,0 +1,36 @@
+.track {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: calc(var(--z-header) + 1);
+}
+
+.track[hidden] {
+  display: none;
+}
+
+.bar {
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--color-accent-hover);
+  animation: slide 1.1s ease-in-out infinite;
+}
+
+@keyframes slide {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(250%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar {
+    width: 100%;
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    50% { opacity: 0.4; }
+  }
+}

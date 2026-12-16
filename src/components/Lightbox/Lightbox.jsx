@@ -55,7 +55,7 @@ const Lightbox = ({ images, index, onClose, onIndexChange }) => {
             onTouchStart={(event) => { touchStartX.current = event.touches[0].clientX }}
             onTouchEnd={handleTouchEnd}
           >
-            <img className={styles.image} src={images[index].src} alt={images[index].alt} />
+            <img className={styles.image} src={images[index].src} alt={images[index].alt} decoding="async" />
             <figcaption className={styles.caption} aria-live="polite">
               {index + 1} of {count}
             </figcaption>

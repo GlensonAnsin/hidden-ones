@@ -22,6 +22,7 @@ const Background = ({ image, isVideoPlaying }) => {
               className={slot === layers.front ? `${styles.image} ${styles.visible}` : styles.image}
               src={src}
               alt=""
+              decoding="async"
             />
           ),
       )}

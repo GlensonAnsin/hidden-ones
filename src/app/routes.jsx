@@ -1,19 +1,21 @@
-import HomePage from '../pages/HomePage'
-import GamesPage from '../pages/GamesPage'
-import AssassinsPage from '../pages/AssassinsPage'
-import NewsPage from '../pages/NewsPage'
-import ContactPage from '../pages/ContactPage'
-import GameDetailPage from '../pages/GameDetailPage'
-import AssassinDetailPage from '../pages/AssassinDetailPage'
+import { RootLayout, ProgressBar } from '../components/RouteProgress/RouteProgress'
 import NotFoundPage from '../pages/NotFoundPage'
 
+const page = (load) => () => load().then((m) => ({ Component: m.default }))
+
 export const routes = [
-  { path: '/', element: <HomePage /> },
-  { path: '/acgames', element: <GamesPage /> },
-  { path: '/assassins', element: <AssassinsPage /> },
-  { path: '/news', element: <NewsPage /> },
-  { path: '/contactdev', element: <ContactPage /> },
-  { path: '/acgames/:slug', element: <GameDetailPage /> },
-  { path: '/assassins/:slug', element: <AssassinDetailPage /> },
-  { path: '*', element: <NotFoundPage /> },
+  {
+    element: <RootLayout />,
+    HydrateFallback: ProgressBar,
+    children: [
+      { path: '/', lazy: page(() => import('../pages/HomePage')) },
+      { path: '/acgames', lazy: page(() => import('../pages/GamesPage')) },
+      { path: '/assassins', lazy: page(() => import('../pages/AssassinsPage')) },
+      { path: '/news', lazy: page(() => import('../pages/NewsPage')) },
+      { path: '/contactdev', lazy: page(() => import('../pages/ContactPage')) },
+      { path: '/acgames/:slug', lazy: page(() => import('../pages/GameDetailPage')) },
+      { path: '/assassins/:slug', lazy: page(() => import('../pages/AssassinDetailPage')) },
+      { path: '*', element: <NotFoundPage /> },
+    ],
+  },
 ]
