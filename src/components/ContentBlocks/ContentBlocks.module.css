@@ -7,7 +7,7 @@
 .heading {
   margin-top: var(--space-4);
   font-size: var(--step-1);
-  scroll-margin-top: calc(var(--header-height) + 3.5rem);
+  scroll-margin-top: 3rem;
 }
 
 .heading:first-child {
@@ -34,4 +34,10 @@
 
 .list b {
   margin-right: 0.25em;
+}
+
+@media (min-width: 64em) {
+  .heading {
+    scroll-margin-top: 0;
+  }
 }

@@ -5,7 +5,7 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  scroll-margin-top: calc(var(--header-height) + 3.5rem);
+  scroll-margin-top: 3rem;
 }
 
 .title {
@@ -15,5 +15,11 @@
 @media (min-width: 48em) {
   .section {
     padding: var(--space-8);
+  }
+}
+
+@media (min-width: 64em) {
+  .section {
+    scroll-margin-top: 0;
   }
 }
