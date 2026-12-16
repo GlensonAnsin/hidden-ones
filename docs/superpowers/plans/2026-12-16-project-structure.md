@@ -52,7 +52,7 @@ Content block (used by `ContentBlocks`):
 
 ```
 { type: 'heading',   text }                    -> <p><b>text</b></p>
-{ type: 'paragraph', text }                    -> <p>text</p>
+{ type: 'paragraph', label?, text }             -> <p><b>label</b>text</p> (label optional)
 { type: 'break' }                              -> <br />
 { type: 'list', ordered: boolean, items: [ { label?, text?, list? } ] }
                                                -> <ol|ul><li><b>label</b>text{nested list}</li></ol|ul>
@@ -363,6 +363,9 @@ function toBlock(el) {
     case 'p': {
       const kids = children(el)
       if (kids.length === 1 && kids[0].type === 'JSXElement' && tagName(kids[0]) === 'b') return { type: 'heading', text: textOf(kids[0]) }
+      if (kids[0]?.type === 'JSXElement' && tagName(kids[0]) === 'b' && kids.length === 2 && kids[1].type === 'JSXText') {
+        return { type: 'paragraph', label: textOf(kids[0]), text: jsxText(kids[1].value) }
+      }
       return { type: 'paragraph', text: textOf(el) }
     }
     default: return fail(`unexpected <${tagName(el)}> in content`)
@@ -756,7 +759,7 @@ const ContentBlocks = ({ blocks }) =>
       case 'heading':
         return <p key={index}><b>{block.text}</b></p>
       case 'paragraph':
-        return <p key={index}>{block.text}</p>
+        return <p key={index}>{block.label && <b>{block.label}</b>}{block.text}</p>
       case 'break':
         return <br key={index} />
       case 'list':
