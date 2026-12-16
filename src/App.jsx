@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
-import Background from "./Components/Background/Background";
-import Navbar from "./Components/Navbar/Navbar";
-import Hero from "./Components/Hero/Hero";
-import ScrollToTop from "./Components/ScrollToTop/ScrollToTop";
+import Background from "./features/home/Background";
+import Navbar from "./components/Navbar/Navbar";
+import Hero from "./features/home/Hero";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 
 const App = () => {
   let heroData = [

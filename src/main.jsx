@@ -1,57 +1,57 @@
 import React, { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
-import './index.css'
+import './styles/global.css'
 import {
   createBrowserRouter,
   RouterProvider,
   Route,
   useLocation
 } from 'react-router-dom';
-import AcGames from './Components/Webpages/AcGames/AcGames.jsx'
-import Assassins from './Components/Webpages/Assassins/Assassins.jsx'
-import News from './Components/Webpages/News/News.jsx'
-import ContactDev from './Components/Webpages/ContactDeveloper/ContactDev.jsx'
-import Ac1 from './Components/Webpages/AcGames/GameDetails/Ac1.jsx'
-import Ac2 from './Components/Webpages/AcGames/GameDetails/Ac2.jsx'
-import AcBH from './Components/Webpages/AcGames/GameDetails/AcBH.jsx'
-import AcRev from './Components/Webpages/AcGames/GameDetails/AcRev.jsx'
-import Ac3 from './Components/Webpages/AcGames/GameDetails/Ac3.jsx'
-import AcLiberation from './Components/Webpages/AcGames/GameDetails/AcLiberation.jsx'
-import AcBF from './Components/Webpages/AcGames/GameDetails/AcBF.jsx'
-import AcFC from './Components/Webpages/AcGames/GameDetails/AcFC.jsx'
-import AcRogue from './Components/Webpages/AcGames/GameDetails/AcRogue.jsx'
-import AcUnity from './Components/Webpages/AcGames/GameDetails/AcUnity.jsx'
-import AcSyndicate from './Components/Webpages/AcGames/GameDetails/AcSyndicate.jsx'
-import AcOrigins from './Components/Webpages/AcGames/GameDetails/AcOrigins.jsx'
-import AcOdyssey from './Components/Webpages/AcGames/GameDetails/AcOdyssey.jsx'
-import AcValhalla from './Components/Webpages/AcGames/GameDetails/AcValhalla.jsx'
-import AcMirage from './Components/Webpages/AcGames/GameDetails/AcMirage.jsx'
-import AcShadows from './Components/Webpages/AcGames/GameDetails/AcShadows.jsx'
-import Altair from './Components/Webpages/Assassins/AssassinDetails/Altair.jsx';
-import Ezio from './Components/Webpages/Assassins/AssassinDetails/Ezio.jsx';
-import Connor from './Components/Webpages/Assassins/AssassinDetails/Connor.jsx';
-import Aveline from './Components/Webpages/Assassins/AssassinDetails/Aveline.jsx';
-import Edward from './Components/Webpages/Assassins/AssassinDetails/Edward.jsx';
-import Adewale from './Components/Webpages/Assassins/AssassinDetails/Adewale.jsx';
-import Shay from './Components/Webpages/Assassins/AssassinDetails/Shay.jsx';
-import Arno from './Components/Webpages/Assassins/AssassinDetails/Arno.jsx';
-import Jacob from './Components/Webpages/Assassins/AssassinDetails/Jacob.jsx';
-import Evie from './Components/Webpages/Assassins/AssassinDetails/Evie.jsx';
-import Bayek from './Components/Webpages/Assassins/AssassinDetails/Bayek.jsx';
-import Aya from './Components/Webpages/Assassins/AssassinDetails/Aya.jsx';
-import Kassandra from './Components/Webpages/Assassins/AssassinDetails/Kassandra.jsx';
-import Eivor from './Components/Webpages/Assassins/AssassinDetails/Eivor.jsx';
-import Basim from './Components/Webpages/Assassins/AssassinDetails/Basim.jsx';
-import Yasuke from './Components/Webpages/Assassins/AssassinDetails/Yasuke.jsx';
-import Naoe from './Components/Webpages/Assassins/AssassinDetails/Naoe.jsx';
-import Lydia from './Components/Webpages/Assassins/AssassinDetails/Lydia.jsx';
-import Achilles from './Components/Webpages/Assassins/AssassinDetails/Achilles.jsx';
-import AlMualim from './Components/Webpages/Assassins/AssassinDetails/AlMualim.jsx';
-import Darius from './Components/Webpages/Assassins/AssassinDetails/Darius.jsx';
-import Giovanni from './Components/Webpages/Assassins/AssassinDetails/Giovanni.jsx';
-import Henry from './Components/Webpages/Assassins/AssassinDetails/Henry.jsx';
-import Hope from './Components/Webpages/Assassins/AssassinDetails/Hope.jsx';
+import AcGames from './legacy/Webpages/AcGames/AcGames.jsx'
+import Assassins from './legacy/Webpages/Assassins/Assassins.jsx'
+import News from './legacy/Webpages/News/News.jsx'
+import ContactDev from './legacy/Webpages/ContactDeveloper/ContactDev.jsx'
+import Ac1 from './legacy/Webpages/AcGames/GameDetails/Ac1.jsx'
+import Ac2 from './legacy/Webpages/AcGames/GameDetails/Ac2.jsx'
+import AcBH from './legacy/Webpages/AcGames/GameDetails/AcBH.jsx'
+import AcRev from './legacy/Webpages/AcGames/GameDetails/AcRev.jsx'
+import Ac3 from './legacy/Webpages/AcGames/GameDetails/Ac3.jsx'
+import AcLiberation from './legacy/Webpages/AcGames/GameDetails/AcLiberation.jsx'
+import AcBF from './legacy/Webpages/AcGames/GameDetails/AcBF.jsx'
+import AcFC from './legacy/Webpages/AcGames/GameDetails/AcFC.jsx'
+import AcRogue from './legacy/Webpages/AcGames/GameDetails/AcRogue.jsx'
+import AcUnity from './legacy/Webpages/AcGames/GameDetails/AcUnity.jsx'
+import AcSyndicate from './legacy/Webpages/AcGames/GameDetails/AcSyndicate.jsx'
+import AcOrigins from './legacy/Webpages/AcGames/GameDetails/AcOrigins.jsx'
+import AcOdyssey from './legacy/Webpages/AcGames/GameDetails/AcOdyssey.jsx'
+import AcValhalla from './legacy/Webpages/AcGames/GameDetails/AcValhalla.jsx'
+import AcMirage from './legacy/Webpages/AcGames/GameDetails/AcMirage.jsx'
+import AcShadows from './legacy/Webpages/AcGames/GameDetails/AcShadows.jsx'
+import Altair from './legacy/Webpages/Assassins/AssassinDetails/Altair.jsx';
+import Ezio from './legacy/Webpages/Assassins/AssassinDetails/Ezio.jsx';
+import Connor from './legacy/Webpages/Assassins/AssassinDetails/Connor.jsx';
+import Aveline from './legacy/Webpages/Assassins/AssassinDetails/Aveline.jsx';
+import Edward from './legacy/Webpages/Assassins/AssassinDetails/Edward.jsx';
+import Adewale from './legacy/Webpages/Assassins/AssassinDetails/Adewale.jsx';
+import Shay from './legacy/Webpages/Assassins/AssassinDetails/Shay.jsx';
+import Arno from './legacy/Webpages/Assassins/AssassinDetails/Arno.jsx';
+import Jacob from './legacy/Webpages/Assassins/AssassinDetails/Jacob.jsx';
+import Evie from './legacy/Webpages/Assassins/AssassinDetails/Evie.jsx';
+import Bayek from './legacy/Webpages/Assassins/AssassinDetails/Bayek.jsx';
+import Aya from './legacy/Webpages/Assassins/AssassinDetails/Aya.jsx';
+import Kassandra from './legacy/Webpages/Assassins/AssassinDetails/Kassandra.jsx';
+import Eivor from './legacy/Webpages/Assassins/AssassinDetails/Eivor.jsx';
+import Basim from './legacy/Webpages/Assassins/AssassinDetails/Basim.jsx';
+import Yasuke from './legacy/Webpages/Assassins/AssassinDetails/Yasuke.jsx';
+import Naoe from './legacy/Webpages/Assassins/AssassinDetails/Naoe.jsx';
+import Lydia from './legacy/Webpages/Assassins/AssassinDetails/Lydia.jsx';
+import Achilles from './legacy/Webpages/Assassins/AssassinDetails/Achilles.jsx';
+import AlMualim from './legacy/Webpages/Assassins/AssassinDetails/AlMualim.jsx';
+import Darius from './legacy/Webpages/Assassins/AssassinDetails/Darius.jsx';
+import Giovanni from './legacy/Webpages/Assassins/AssassinDetails/Giovanni.jsx';
+import Henry from './legacy/Webpages/Assassins/AssassinDetails/Henry.jsx';
+import Hope from './legacy/Webpages/Assassins/AssassinDetails/Hope.jsx';
 
 const router = createBrowserRouter([
   {
