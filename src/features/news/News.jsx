@@ -26,7 +26,7 @@ const News = () => {
                 <h2>{article.title}</h2>
                 {article.urlToImage && (
                   <div onClick={() => setSelectedImage(article.urlToImage)}>
-                    <img src={article.urlToImage} alt="image" style={{ width: '300px' }} />
+                    <img src={article.urlToImage} alt={article.title} style={{ width: '300px' }} />
                   </div>
                 )}
                 <p>{article.description}</p>

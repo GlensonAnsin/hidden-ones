@@ -9,7 +9,7 @@ const AssassinDetail = ({ assassin }) => (
       <BackButton to="/assassins" />
       <div className="assassin-poster-detail-container">
         <div className="assassin-poster-container">
-          <img className="assassin-poster" src={assassin.poster} alt="poster" />
+          <img className="assassin-poster" src={assassin.poster} alt={assassin.name} />
         </div>
         <div className="assassin-details-container">
           <h2>{assassin.name}</h2>

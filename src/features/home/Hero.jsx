@@ -19,7 +19,11 @@ const Hero = ({ slide, slideCount, activeIndex, onSelectSlide, isVideoPlaying, o
         ))}
       </ul>
       <div className="hero-play">
-        <img onClick={onTogglePlay} src={isVideoPlaying ? pauseButton : playButton} />
+        <img
+          onClick={onTogglePlay}
+          src={isVideoPlaying ? pauseButton : playButton}
+          alt={isVideoPlaying ? 'Pause background video' : 'Play background video'}
+        />
         <p>Play video</p>
       </div>
     </div>

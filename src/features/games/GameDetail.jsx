@@ -33,7 +33,7 @@ const GameDetail = ({ game }) => {
         <BackButton to="/acgames" />
         <div className="poster-detail-container">
           <div className="poster-container">
-            <img className="ac-poster" src={game.poster} alt="poster" />
+            <img className="ac-poster" src={game.poster} alt={`${game.title} poster`} />
           </div>
           <div className="details-container">
             <h2>{game.title}</h2>
@@ -50,7 +50,7 @@ const GameDetail = ({ game }) => {
           <div className="trailer-container">
             <h3>Trailer</h3>
             <div className="video-container">
-              <iframe src={`https://www.youtube.com/embed/${game.trailerId}`}></iframe>
+              <iframe src={`https://www.youtube.com/embed/${game.trailerId}`} title={`${game.title} trailer`}></iframe>
             </div>
           </div>
           <br />
@@ -66,9 +66,9 @@ const GameDetail = ({ game }) => {
           <div className="gallery-container">
             <h3>Gallery</h3>
             <div className="pic-container">
-              {game.gallery.map((picture) => (
+              {game.gallery.map((picture, index) => (
                 <div key={picture} onClick={() => setSelectedImage(picture)} className="pic">
-                  <img src={picture} alt="picture" />
+                  <img src={picture} alt={`${game.title} screenshot ${index + 1}`} />
                 </div>
               ))}
             </div>

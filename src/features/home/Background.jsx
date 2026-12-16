@@ -9,7 +9,7 @@ const Background = ({ image, isVideoPlaying }) => {
       </video>
     )
   }
-  return <img className="background fade-in" src={image} />
+  return <img className="background fade-in" src={image} alt="" />
 }
 
 export default Background
