@@ -7,3 +7,10 @@ body {
   background: #1b1b1b;
   color: white;
 }
+.not-found {
+  padding: 140px 20px;
+  text-align: center;
+}
+.not-found a {
+  color: inherit;
+}
