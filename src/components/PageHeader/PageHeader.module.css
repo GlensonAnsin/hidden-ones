@@ -1,0 +1,21 @@
+.header {
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--reading-width);
+}
+
+.eyebrow {
+  font-size: var(--step--1);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-text);
+}
+
+.title {
+  font-size: var(--step-3);
+}
+
+.intro {
+  color: var(--color-text-muted);
+}

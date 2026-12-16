@@ -1,0 +1,79 @@
+.item {
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  color: var(--color-text);
+  text-decoration: none;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: var(--color-surface-2);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--step-0);
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: underline 2px transparent;
+  text-underline-offset: 0.3em;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.subtitle {
+  font-size: var(--step--1);
+  color: var(--color-text-muted);
+}
+
+.badge {
+  align-self: flex-start;
+  margin-top: var(--space-1);
+  padding: 0.1rem var(--space-2);
+  font-size: var(--step--1);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+}
+
+a.card:hover,
+a.card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-2), 0 0 0 1px var(--color-accent);
+}
+
+a.card:hover .title,
+a.card:focus-visible .title {
+  text-decoration-color: var(--color-accent);
+}
+
+.static .image {
+  filter: grayscale(0.6) brightness(0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.card:hover,
+  a.card:focus-visible {
+    transform: none;
+  }
+}

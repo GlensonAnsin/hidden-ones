@@ -7,7 +7,6 @@ import GameDetailPage from '../pages/GameDetailPage'
 import AssassinDetailPage from '../pages/AssassinDetailPage'
 import NotFoundPage from '../pages/NotFoundPage'
 
-// Import order matters: games.css has to load before assassins.css (shared selectors).
 export const routes = [
   { path: '/', element: <HomePage /> },
   { path: '/acgames', element: <GamesPage /> },

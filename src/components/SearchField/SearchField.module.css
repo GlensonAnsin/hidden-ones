@@ -1,0 +1,30 @@
+.field {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 28rem;
+}
+
+.label {
+  font-size: var(--step--1);
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.input:focus-visible {
+  border-color: var(--color-accent-text);
+}
+
+.count {
+  font-size: var(--step--1);
+  color: var(--color-text-muted);
+}
