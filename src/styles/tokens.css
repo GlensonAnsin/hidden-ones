@@ -1,0 +1,34 @@
+:root {
+  --color-bg: #0e0f11;
+  --color-surface: #16181b;
+  --color-surface-2: #1d2024;
+  --color-border: #2b2f35;
+  --color-text: #ecebe8;
+  --color-text-muted: #a3a8af;
+  --color-accent: #b11318;
+  --color-accent-hover: #d11a20;
+  --color-accent-text: #e5484d;
+
+  --font-display: 'Cinzel', serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --step-1: clamp(1.25rem, 1.1rem + 0.7vw, 1.6rem);
+  --step-2: clamp(1.6rem, 1.3rem + 1.5vw, 2.4rem);
+  --step-3: clamp(2rem, 1.4rem + 3vw, 3.5rem);
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem; --space-16: 4rem;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --shadow-1: 0 2px 8px rgb(0 0 0 / 0.35);
+  --shadow-2: 0 10px 30px rgb(0 0 0 / 0.45);
+  --shadow-3: 0 20px 50px rgb(0 0 0 / 0.55);
+  --content-width: 72rem;
+  --reading-width: 70ch;
+  --header-height: 4rem;
+  --z-header: 50;
+  --z-dialog: 100;
+}
