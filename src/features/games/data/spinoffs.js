@@ -15,6 +15,7 @@ const spinOffs = [
 
 export default spinOffs.map(({ text, ...game }) => ({
   ...game,
+  publisher: game.slug === 'assassins-creed-altairs-chronicles' ? undefined : 'Ubisoft',
   poster: images[game.slug] ?? undefined,
   summary: [{ type: 'paragraph', text }],
   spinOff: true,

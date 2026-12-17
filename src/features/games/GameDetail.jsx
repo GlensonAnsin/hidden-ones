@@ -11,7 +11,13 @@ import Lightbox from '../../components/Lightbox/Lightbox'
 import PrevNext from '../../components/PrevNext/PrevNext'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
 import { useGameRatings } from './useGameRatings'
+import ShareButton from '../../components/ShareButton/ShareButton'
+import GameAssassins from './components/GameAssassins'
+import Expansions from './components/Expansions'
+import SeriesPosition from './components/SeriesPosition'
+import { assassins } from '../assassins/data'
 import { games } from './data'
+import { ASSASSIN_GAME_KEYS } from './data/assassinKeys'
 import styles from './GameDetail.module.css'
 
 const TEXT_SECTIONS = [
@@ -24,6 +30,13 @@ const TEXT_SECTIONS = [
   { id: 'reception', key: 'reception', label: 'Reception' },
 ]
 
+const ordinal = (n) => {
+  const suffix = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'
+  return `${n}${suffix}`
+}
+
+const mainCount = games.filter((item) => item.storyOrder).length
+
 const toLink = ({ slug, title }) => ({ slug, title })
 
 const GameDetail = ({ game }) => {
@@ -31,16 +44,23 @@ const GameDetail = ({ game }) => {
   const thumbnails = useRef([])
   const { ratings, loading, error } = useGameRatings(game.rawgId)
 
+  const gameAssassins = useMemo(() => {
+    const key = ASSASSIN_GAME_KEYS[game.slug]
+    return key ? assassins.filter((assassin) => assassin.game === key) : []
+  }, [game.slug])
+
   const sections = useMemo(() => {
     const list = [{ id: 'overview', label: 'Overview' }]
     if (game.trailerId) list.push({ id: 'trailer', label: 'Trailer' })
     TEXT_SECTIONS.slice(1).forEach(({ id, key, label }) => {
       if (game[key]?.length) list.push({ id, label })
     })
+    if (gameAssassins.length) list.push({ id: 'assassins', label: 'Assassins' })
+    if (game.expansions?.length) list.push({ id: 'expansions', label: 'Expansions' })
     if (game.gallery?.length) list.push({ id: 'gallery', label: 'Gallery' })
     list.push({ id: 'reviews', label: 'Reviews' })
     return list
-  }, [game])
+  }, [game, gameAssassins])
   const ids = useMemo(() => sections.map((section) => section.id), [sections])
   const activeId = useScrollSpy(ids)
 
@@ -71,9 +91,18 @@ const GameDetail = ({ game }) => {
           facts={[
             { label: 'Release Date', value: game.releaseDate },
             { label: 'Platform', value: game.platform },
-            { label: 'Size', value: game.size },
+            { label: 'Developer', value: game.developer },
+            { label: 'Publisher', value: game.publisher },
+            { label: 'Setting', value: game.settingInfo },
+            { label: 'Protagonist', value: game.protagonist },
+            { label: 'Story order', value: game.storyOrder && `${ordinal(game.storyOrder)} of ${mainCount}` },
+            { label: 'Install size (PC)', value: game.size },
           ]}
         />
+        <div className={styles.meta}>
+          <SeriesPosition index={position} total={games.length} prev={prev && toLink(prev)} next={next && toLink(next)} basePath="/acgames" />
+          <ShareButton title={game.title} />
+        </div>
         <div className={styles.layout}>
           <SectionNav sections={sections} activeId={activeId} />
           <div className={styles.sections}>
@@ -91,6 +120,16 @@ const GameDetail = ({ game }) => {
                   <ContentBlocks blocks={game[key]} />
                 </ContentSection>
               ) : null,
+            )}
+            {gameAssassins.length > 0 && (
+              <ContentSection id="assassins" title="Assassins in this game">
+                <GameAssassins assassins={gameAssassins} />
+              </ContentSection>
+            )}
+            {game.expansions?.length > 0 && (
+              <ContentSection id="expansions" title="Expansions and DLC">
+                <Expansions items={game.expansions} />
+              </ContentSection>
             )}
             {game.gallery?.length > 0 && (
               <ContentSection id="gallery" title="Gallery">
