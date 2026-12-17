@@ -37,7 +37,13 @@ let done = 0
 const unmatched = []
 for (const file of fs.existsSync(inbox) ? fs.readdirSync(inbox) : []) {
   if (!/\.(png|jpe?g|webp|avif|gif)$/i.test(file)) continue
-  const entry = index.get(norm(path.parse(file).name))
+  const base = norm(path.parse(file).name)
+  let entry = index.get(base)
+  if (!entry) {
+    // wiki filenames often add suffixes (ACU, Pro, Render); take the longest character name found inside the filename
+    const hits = [...index.keys()].filter((key) => key.length >= 5 && base.includes(key)).sort((a, b) => b.length - a.length)
+    if (hits.length) entry = index.get(hits[0])
+  }
   if (!entry) { unmatched.push(file); continue }
   await sharp(path.join(inbox, file)).resize({ width: 300, withoutEnlargement: true }).webp({ quality: 82 }).toFile(path.join(outDir, `${entry.slug}.webp`))
   flags[entry.slug] = true
