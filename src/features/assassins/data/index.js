@@ -2,6 +2,7 @@ import { GAME_ORDER } from './meta'
 import imageFlags from './characters/images.json'
 import core from './characters/core'
 import portraits from './portraits'
+import details from './details'
 import imageUrls from './characters/image-urls.json'
 
 const coreSlugs = new Set(core.map(({ slug }) => slug))
@@ -17,10 +18,13 @@ const toEntry = ({ slug, name, game, role, summary }) => ({
   poster: portraits[slug]?.poster ?? (imageFlags[slug] ? `/characters/${slug}.webp` : imageUrls[slug] ?? undefined),
   cardPoster: portraits[slug]?.card,
   hasDetail: true,
-  rank: role,
-  biography: [{ type: 'paragraph', text: summary }],
+  born: details[slug]?.born,
+  died: details[slug]?.died,
+  affiliation: details[slug]?.affiliation,
+  rank: details[slug]?.rank ?? role,
+  biography: details[slug]?.biography ?? [{ type: 'paragraph', text: summary }],
   faction: 'assassins',
-  compact: true,
+  compact: !details[slug],
   game,
 })
 
