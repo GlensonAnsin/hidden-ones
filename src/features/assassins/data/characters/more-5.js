@@ -405,15 +405,6 @@ export default [
     "wiki": "Qasim_al-Dani"
   },
   {
-    "slug": "qian",
-    "name": "Qian",
-    "game": "dynasty",
-    "faction": "assassins",
-    "role": "Tang soldier turned Hidden One",
-    "summary": "A Tang soldier who defended Changshan in 756 and later joined Li E's new group of Hidden Ones.",
-    "wiki": "Qian"
-  },
-  {
     "slug": "qulan-gal",
     "name": "Qulan Gal",
     "game": "ac2",

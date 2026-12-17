@@ -1,14 +1,5 @@
 export default [
   {
-    "slug": "al-mualim",
-    "name": "Al Mualim",
-    "game": "ac1",
-    "faction": "assassins",
-    "role": "Mentor of the Levantine Assassins at Masyaf",
-    "summary": "The stern leader of the Assassins in Masyaf, who strips Altair of his rank and sends him to kill nine men across the Holy Land. His guidance hides motives that Altair only uncovers near the end of the hunt.",
-    "wiki": "Al_Mualim"
-  },
-  {
     "slug": "jamal",
     "name": "Jamal",
     "game": "ac1",
