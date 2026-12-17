@@ -9,7 +9,7 @@
 .controls {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: var(--space-4) var(--space-8);
 }
 
