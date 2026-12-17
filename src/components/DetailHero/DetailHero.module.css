@@ -4,7 +4,7 @@
   align-items: end;
 }
 
-.poster:is(img) {
+.poster.whole:is(img) {
   object-fit: contain;
   background: #fff;
 }

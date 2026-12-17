@@ -3,12 +3,12 @@ import { Link } from 'react-router-dom'
 import { getInitials } from './initials'
 import styles from './PosterCard.module.css'
 
-const PosterCard = ({ to, image, title, subtitle, alt, badge }) => {
+const PosterCard = ({ to, image, title, subtitle, alt, badge, whole }) => {
   const [failed, setFailed] = useState(false)
   const content = (
     <>
       {image && !failed ? (
-        <img className={styles.image} src={image} alt={alt} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+        <img className={`${styles.image} ${whole ? styles.whole : ''}`} src={image} alt={alt} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
       ) : (
         <span className={`${styles.image} ${styles.initials}`} aria-hidden="true">{getInitials(title)}</span>
       )}

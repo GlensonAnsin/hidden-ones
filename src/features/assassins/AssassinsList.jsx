@@ -62,6 +62,7 @@ const AssassinsList = ({ assassins }) => {
             <CatalogGrid>
               {shown.map((assassin) => (
                 <PosterCard
+                whole
                   key={assassin.slug}
                   to={assassin.hasDetail ? `/assassins/${assassin.slug}` : undefined}
                   image={assassin.cardPoster ?? assassin.poster}

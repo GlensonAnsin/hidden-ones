@@ -36,6 +36,7 @@ const GamesList = ({ games }) => {
                 alt={`Cover of ${game.cardTitle ?? game.title}`}
                 title={game.cardTitle ?? game.title}
                 subtitle={releaseYear(game)}
+                badge={game.spinOff ? 'Spin-off' : undefined}
               />
             ))}
           </CatalogGrid>

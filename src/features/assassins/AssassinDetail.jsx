@@ -39,6 +39,7 @@ const AssassinDetail = ({ assassin }) => {
       <div className={styles.page}>
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Assassins', to: '/assassins' }, { label: assassin.name }]} />
         <DetailHero
+          whole
           image={assassin.poster}
           alt={`Portrait of ${assassin.name}`}
           title={assassin.name}

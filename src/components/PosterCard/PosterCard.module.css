@@ -24,6 +24,10 @@
 }
 
 .image:is(img) {
+  object-fit: cover;
+}
+
+.image.whole:is(img) {
   object-fit: contain;
   background: #fff;
 }

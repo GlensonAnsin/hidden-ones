@@ -14,6 +14,7 @@ import assassinsCreedOdyssey from './assassinsCreedOdyssey'
 import assassinsCreedValhalla from './assassinsCreedValhalla'
 import assassinsCreedMirage from './assassinsCreedMirage'
 import assassinsCreedShadows from './assassinsCreedShadows'
+import spinOffs from './spinoffs'
 
 export const games = [
   assassinsCreed,
@@ -32,6 +33,7 @@ export const games = [
   assassinsCreedValhalla,
   assassinsCreedMirage,
   assassinsCreedShadows,
+  ...spinOffs,
 ]
 
 export const getGameBySlug = (slug) => games.find((game) => game.slug === slug)
