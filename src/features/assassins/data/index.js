@@ -100,6 +100,7 @@ const GAME_BY_SLUG = {
   eivor: 'valhalla',
   basim: 'mirage',
   roshan: 'mirage',
+  tabai: 'blackflag',
   darius: 'odyssey',
   henry: 'syndicate',
   hope: 'rogue',
@@ -156,6 +157,6 @@ const compact = Object.values(import.meta.glob('./characters/*.js', { eager: tru
   .map(toEntry)
   .sort((a, b) => gameRank(a.game) - gameRank(b.game) || a.name.localeCompare(b.name))
 
-export const assassins = [...handWritten.map(withMeta), ...compact]
+export const assassins = [...handWritten.map(withMeta), ...compact].sort((a, b) => gameRank(a.game) - gameRank(b.game))
 
 export const getAssassinBySlug = (slug) => assassins.find((assassin) => assassin.hasDetail && assassin.slug === slug)
