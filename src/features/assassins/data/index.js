@@ -2,8 +2,15 @@ import { GAME_ORDER } from './meta'
 import imageFlags from './characters/images.json'
 import core from './characters/core'
 import portraits from './portraits'
-import details from './details'
+import baseDetails from './details'
 import imageUrls from './characters/image-urls.json'
+
+const generatedDetails = Object.assign(
+  {},
+  ...Object.values(import.meta.glob('./details-gen/*.js', { eager: true })).map((module) => module.default),
+)
+
+const details = { ...generatedDetails, ...baseDetails }
 
 const coreSlugs = new Set(core.map(({ slug }) => slug))
 
