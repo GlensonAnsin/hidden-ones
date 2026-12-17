@@ -65,7 +65,7 @@ export default [
   {
     "slug": "basim",
     "name": "Basim Ibn Ishaq",
-    "game": "mirage",
+    "game": "valhalla",
     "faction": "assassins",
     "role": "Hidden One of Alamut",
     "summary": "A young thief from ninth-century Baghdad who joins the Hidden Ones and becomes central to the series, with ties to the Isu Loki.",

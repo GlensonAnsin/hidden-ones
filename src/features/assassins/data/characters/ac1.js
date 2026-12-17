@@ -23,7 +23,7 @@ export default [
     "game": "ac1",
     "faction": "assassins",
     "role": "Combat instructor of the Assassins at Masyaf",
-    "summary": "A veteran Assassin who trains new recruits in the arts of combat at Masyaf.",
+    "summary": "Combat instructor of the Levantine Brotherhood who trained new recruits at Masyaf. He died around 1226.",
     "wiki": "Rauf"
   },
   {

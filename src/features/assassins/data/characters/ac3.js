@@ -14,7 +14,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "Colonial Assassin during the Seven Years' War",
-    "summary": "A Native American Assassin active in colonial North America in the 1750s, who crosses paths with Haytham.",
+    "summary": "A Native American Assassin of the Colonial Brotherhood during the Seven Years War. He first served the French Army as a young mercenary before his path crossed with the Brotherhood.",
     "wiki": "Kesegowaase"
   },
   {
@@ -32,7 +32,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "Crew member of the Providence and British Assassin",
-    "summary": "A British Assassin who served on board the Providence, a ship used by the Brotherhood.",
+    "summary": "A British Assassin and crew member of the Providence, he died in 1754 after Haytham Kenway took the Miko amulet from the Royal Opera House in Covent Garden.",
     "wiki": "Louis_Mills"
   },
   {
@@ -59,7 +59,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "Colonial Assassin recruit in Boston",
-    "summary": "An Irish recruit of the Colonial Brotherhood based in Boston.",
+    "summary": "An Irish member of the Colonial Brotherhood who lived in Boston in the latter half of the 18th century.",
     "wiki": "Duncan_Little"
   },
   {
@@ -95,7 +95,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "Colonial Assassin recruit",
-    "summary": "A member of the Colonial Brotherhood in the later eighteenth century.",
+    "summary": "Nicknamed Dobby, she grew up in northern New York City working as a courier before joining the Colonial Brotherhood in the latter half of the 18th century.",
     "wiki": "Deborah_Carter"
   },
   {
@@ -104,7 +104,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "French-Canadian chef and Colonial Assassin recruit",
-    "summary": "A Boston chef helped by Connor against British tax collectors who later joins the Brotherhood.",
+    "summary": "A French-Canadian chef in Boston during the American Revolutionary War, helped by Connor when British forces tried to collect taxes from him. He later joined the Colonial Brotherhood.",
     "wiki": "Stephane_Chapheau"
   },
   {
@@ -113,7 +113,7 @@ export default [
     "game": "ac3",
     "faction": "assassins",
     "role": "Russian Brotherhood Assassin",
-    "summary": "A Czech-Russian Assassin of the late nineteenth and early twentieth centuries, whose actions echo in the modern age.",
+    "summary": "A Czech-Russian member of the Russian Brotherhood known as Kolya, active in the late 19th and early 20th centuries. He died in 1928.",
     "wiki": "Nikolai_Orelov"
   }
 ]

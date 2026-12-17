@@ -59,7 +59,7 @@ export default [
     "game": "blackflag",
     "faction": "assassins",
     "role": "Maya Mentor of the West Indies Brotherhood",
-    "summary": "A Maya Mentor of the Caribbean Assassins and the father of Ah Tabai.",
+    "summary": "A Maya Mentor of the West Indies Brotherhood and the father of Ah Tabai, covered in the Assassin's Creed Initiates database.",
     "wiki": "Bahlam"
   },
   {
@@ -68,7 +68,7 @@ export default [
     "game": "blackflag",
     "faction": "assassins",
     "role": "Canadian Assassin, captain of the Altair II",
-    "summary": "A modern-day Assassin captain of the Altair II, who belongs to the Canadian Brotherhood.",
+    "summary": "A modern-day member of the Canadian Brotherhood of Assassins who captains the Altair II.",
     "wiki": "Susan_Drayton"
   },
   {

@@ -5,7 +5,7 @@ export default [
     "game": "odyssey",
     "faction": "assassins",
     "role": "Leader of the Persian Order of the Ancients",
-    "summary": "The Tusk of Persia, head of the Order of Dominion branch.",
+    "summary": "Known as the Tusk of Persia, he led the Persian branch of the Order of the Ancients and headed its Order of Dominion, operating across the Achaemenid Empire and Greece in the 5th century BCE.",
     "wiki": "Amorges"
   },
   {
@@ -14,7 +14,7 @@ export default [
     "game": "odyssey",
     "faction": "assassins",
     "role": "Magus of the Order of Hunters",
-    "summary": "Known as the Huntsman.",
+    "summary": "Known as the Huntsman, a Persian-born member of the Order of the Ancients who served as Magus of its Order of Hunters branch in Persia and Greece until around 429 BCE.",
     "wiki": "Pactyas"
   },
   {

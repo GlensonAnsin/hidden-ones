@@ -2,7 +2,7 @@ export default [
   {
     "slug": "miguel-ramon-carlo-de-lugo",
     "name": "Miguel Ramón Carlo de Lugo",
-    "game": "other",
+    "game": "revelations",
     "faction": "assassins",
     "role": "Florida Assassin, born 1494",
     "summary": "A member of an early West Indies Brotherhood of Assassins based in Florida, known from the Discover Your Legacy mobile spin-off.",

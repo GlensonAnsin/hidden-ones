@@ -158,7 +158,7 @@ export default [
     "game": "mirage",
     "faction": "assassins",
     "role": "Alamut Hidden One of the ninth century",
-    "summary": "A Hidden One of the Alamut Brotherhood who was among those held captive in the ninth century.",
+    "summary": "A Hidden One of the Alamut Brotherhood who was taken captive and died in the 860s.",
     "wiki": "Tabban"
   },
   {
@@ -176,7 +176,7 @@ export default [
     "game": "novels",
     "faction": "assassins",
     "role": "Levantine Assassin and son of Malik",
-    "summary": "Known as Tazim, he was a Levantine Assassin in the 1220s and the son of Malik Al-Sayf.",
+    "summary": "Malik \"Tazim\" Al-Sayf was a Levantine Assassin active in the 1220s and the son of Malik Al-Sayf.",
     "wiki": "Tazim_Al-Sayf"
   },
   {
@@ -464,7 +464,7 @@ export default [
     "game": "novels",
     "faction": "assassins",
     "role": "Mentor of the Chinese Brotherhood",
-    "summary": "The early 18th-century Mentor of the Chinese Brotherhood, who led it through a near-destruction by purge.",
+    "summary": "The early 18th-century Mentor of the Chinese Brotherhood and nephew of a Macau trading-company head. He sought to topple the Qing dynasty after it nearly wiped out his order.",
     "wiki": "Xiao_Han"
   },
   {
@@ -482,7 +482,7 @@ export default [
     "game": "other",
     "faction": "assassins",
     "role": "Japanese general and Assassin",
-    "summary": "A Sengoku period general who was also a member of the Japanese Brotherhood of Assassins.",
+    "summary": "A Japanese general (1546-1605) who was also secretly a member of the Japanese Brotherhood of Assassins.",
     "wiki": "Yamauchi_Kazutoyo"
   },
   {
@@ -500,7 +500,7 @@ export default [
     "game": "novels",
     "faction": "assassins",
     "role": "Assassin cell member in China",
-    "summary": "A member of an Assassin cell operating in China who died in 2016.",
+    "summary": "A member of an Assassin cell operating in China from the 1970s until her death in 2016.",
     "wiki": "Yanmei"
   },
   {
@@ -527,7 +527,7 @@ export default [
     "game": "dynasty",
     "faction": "assassins",
     "role": "Chinese Assassin of the Warring States era",
-    "summary": "A retainer of a feudal lord who died in 453 BCE after the Zhi clan's fall and his efforts against the victors.",
+    "summary": "A Chinese Assassin from the late Zhou era who served a lord of the Zhi clan. After the clan was destroyed in 453 BCE, he plotted revenge on those responsible.",
     "wiki": "Yu_Rang"
   },
   {
@@ -599,7 +599,7 @@ export default [
     "game": "embers",
     "faction": "assassins",
     "role": "Master Assassin and Mentor in Ming China",
-    "summary": "A Master Assassin who led the Chinese Brotherhood in the early 16th century.",
+    "summary": "A Master Assassin (1473-1524) who served as Mentor of the Chinese Brotherhood in the early 16th century.",
     "wiki": "Zhu_Jiuyuan"
   },
   {
