@@ -1,0 +1,63 @@
+export const GAME_ORDER = [
+  'ac1',
+  'ac2',
+  'brotherhood',
+  'revelations',
+  'ac3',
+  'liberation',
+  'blackflag',
+  'rogue',
+  'unity',
+  'syndicate',
+  'origins',
+  'odyssey',
+  'valhalla',
+  'mirage',
+  'shadows',
+]
+
+export const GAME_LABELS = {
+  ac1: "Assassin's Creed",
+  ac2: "Assassin's Creed II",
+  brotherhood: "Assassin's Creed: Brotherhood",
+  revelations: "Assassin's Creed: Revelations",
+  ac3: "Assassin's Creed III",
+  liberation: "Assassin's Creed: Liberation",
+  blackflag: "Assassin's Creed IV: Black Flag",
+  rogue: "Assassin's Creed: Rogue",
+  unity: "Assassin's Creed: Unity",
+  syndicate: "Assassin's Creed: Syndicate",
+  origins: "Assassin's Creed: Origins",
+  odyssey: "Assassin's Creed: Odyssey",
+  valhalla: "Assassin's Creed: Valhalla",
+  mirage: "Assassin's Creed: Mirage",
+  shadows: "Assassin's Creed: Shadows",
+}
+
+export const GAME_SHORT_LABELS = {
+  ac1: 'AC I',
+  ac2: 'AC II',
+  brotherhood: 'Brotherhood',
+  revelations: 'Revelations',
+  ac3: 'AC III',
+  liberation: 'Liberation',
+  blackflag: 'Black Flag',
+  rogue: 'Rogue',
+  unity: 'Unity',
+  syndicate: 'Syndicate',
+  origins: 'Origins',
+  odyssey: 'Odyssey',
+  valhalla: 'Valhalla',
+  mirage: 'Mirage',
+  shadows: 'Shadows',
+}
+
+export const FACTION_LABELS = {
+  assassins: 'Assassin',
+  templars: 'Templar',
+  allies: 'Ally',
+  civilians: 'Civilian',
+  isu: 'Isu',
+  'modern-day': 'Modern day',
+  other: 'Other',
+}

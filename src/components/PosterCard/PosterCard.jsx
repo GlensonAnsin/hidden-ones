@@ -1,10 +1,15 @@
 import { Link } from 'react-router-dom'
+import { getInitials } from './initials'
 import styles from './PosterCard.module.css'
 
 const PosterCard = ({ to, image, title, subtitle, alt, badge }) => {
   const content = (
     <>
-      <img className={styles.image} src={image} alt={alt} loading="lazy" decoding="async" />
+      {image ? (
+        <img className={styles.image} src={image} alt={alt} loading="lazy" decoding="async" />
+      ) : (
+        <span className={`${styles.image} ${styles.initials}`} aria-hidden="true">{getInitials(title)}</span>
+      )}
       <span className={styles.body}>
         <span className={styles.title}>{title}</span>
         {subtitle && <span className={styles.subtitle}>{subtitle}</span>}

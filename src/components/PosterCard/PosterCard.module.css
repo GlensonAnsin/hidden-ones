@@ -23,6 +23,18 @@
   background: var(--color-surface-2);
 }
 
+.initials {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  background: linear-gradient(160deg, var(--color-surface-2), var(--color-surface));
+  user-select: none;
+}
+
 .body {
   display: flex;
   flex-direction: column;
@@ -67,7 +79,7 @@ a.card:focus-visible .title {
   text-decoration-color: var(--color-accent);
 }
 
-.static .image {
+.static img.image {
   filter: grayscale(0.6) brightness(0.8);
 }
 

@@ -1,3 +1,5 @@
+import { GAME_ORDER, FACTION_LABELS } from './meta'
+import imageFlags from './characters/images.json'
 import altair from './altair'
 import ezio from './ezio'
 import connor from './connor'
@@ -35,7 +37,7 @@ import tabai from './tabai'
 import tahira from './tahira'
 import yusuf from './yusuf'
 
-export const assassins = [
+const handWritten = [
   altair,
   ezio,
   connor,
@@ -73,5 +75,69 @@ export const assassins = [
   tahira,
   yusuf,
 ]
+
+const GAME_BY_SLUG = {
+  altair: 'ac1',
+  almualim: 'ac1',
+  kadar: 'ac1',
+  malik: 'ac1',
+  ezio: 'ac2',
+  mario: 'ac2',
+  giovanni: 'ac2',
+  connor: 'ac3',
+  achilles: 'ac3',
+  aveline: 'liberation',
+  edward: 'blackflag',
+  adewale: 'blackflag',
+  mary: 'blackflag',
+  shay: 'rogue',
+  arno: 'unity',
+  jacob: 'syndicate',
+  evie: 'syndicate',
+  bayek: 'origins',
+  aya: 'origins',
+  kassandra: 'odyssey',
+  eivor: 'valhalla',
+  basim: 'mirage',
+  roshan: 'mirage',
+  yasuke: 'shadows',
+  naoe: 'shadows',
+}
+
+const factionOf = ({ affiliation = '' }) =>
+  /templar/i.test(affiliation) && !/assassin|hidden/i.test(affiliation) ? 'templars' : 'assassins'
+
+const withMeta = (entry) => ({
+  ...entry,
+  faction: factionOf(entry),
+  game: GAME_BY_SLUG[entry.slug],
+})
+
+const gameRank = (game) => {
+  const index = GAME_ORDER.indexOf(game)
+  return index === -1 ? GAME_ORDER.length : index
+}
+
+const toEntry = ({ slug, name, game, faction, role, summary }) => ({
+  slug,
+  name,
+  poster: imageFlags[slug] ? `/characters/${slug}.webp` : undefined,
+  hasDetail: true,
+  affiliation: FACTION_LABELS[faction],
+  rank: role,
+  biography: [{ type: 'paragraph', text: summary }],
+  faction,
+  game,
+  compact: true,
+})
+
+const taken = new Set(handWritten.map(({ slug }) => slug))
+const compact = Object.values(import.meta.glob('./characters/*.js', { eager: true }))
+  .flatMap((module) => module.default ?? [])
+  .filter((entry) => entry?.slug && entry.name && !taken.has(entry.slug) && taken.add(entry.slug))
+  .map(toEntry)
+  .sort((a, b) => gameRank(a.game) - gameRank(b.game) || a.name.localeCompare(b.name))
+
+export const assassins = [...handWritten.map(withMeta), ...compact]
 
 export const getAssassinBySlug = (slug) => assassins.find((assassin) => assassin.hasDetail && assassin.slug === slug)

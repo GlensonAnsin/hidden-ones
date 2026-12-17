@@ -5,7 +5,7 @@ import styles from './Navbar.module.css'
 const links = [
   { to: '/', label: 'Home' },
   { to: '/acgames', label: 'AC Games' },
-  { to: '/assassins', label: 'Assassins' },
+  { to: '/assassins', label: 'Characters' },
   { to: '/news', label: 'News' },
   { to: '/contactdev', label: 'Contact' },
 ]

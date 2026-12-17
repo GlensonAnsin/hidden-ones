@@ -9,6 +9,7 @@ import { getHeadings } from '../../components/ContentBlocks/headings'
 import PrevNext from '../../components/PrevNext/PrevNext'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
 import { assassins } from './data'
+import { FACTION_LABELS, GAME_LABELS } from './data/meta'
 import styles from './AssassinDetail.module.css'
 
 const withStory = assassins.filter((assassin) => assassin.hasDetail)
@@ -29,20 +30,25 @@ const AssassinDetail = ({ assassin }) => {
   const prev = withStory[position - 1]
   const next = withStory[position + 1]
 
+  const description = assassin.compact
+    ? `${assassin.name}: ${assassin.rank}`
+    : `Biography of ${assassin.name}, from the Assassin's Creed universe.`
+
   return (
-    <PageLayout title={assassin.name} description={`Biography of ${assassin.name}, from the Assassin's Creed universe.`}>
+    <PageLayout title={assassin.name} description={description}>
       <div className={styles.page}>
-        <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Assassins', to: '/assassins' }, { label: assassin.name }]} />
+        <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Characters', to: '/assassins' }, { label: assassin.name }]} />
         <DetailHero
           image={assassin.poster}
           alt={`Portrait of ${assassin.name}`}
           title={assassin.name}
-          eyebrow="Assassin"
+          eyebrow={FACTION_LABELS[assassin.faction] ?? 'Character'}
           facts={[
             { label: 'Born', value: assassin.born },
             { label: 'Died', value: assassin.died },
             { label: 'Affiliation', value: assassin.affiliation },
-            { label: 'Rank', value: assassin.rank },
+            { label: assassin.compact ? 'Role' : 'Rank', value: assassin.rank },
+            { label: 'Game', value: GAME_LABELS[assassin.game] },
           ]}
         />
         <div className={hasNav ? styles.layout : styles.single}>

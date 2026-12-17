@@ -10,7 +10,7 @@ const NotFoundPage = () => (
       <p className={styles.text}>The page you are looking for does not exist or has moved.</p>
       <div className={styles.actions}>
         <Link to="/acgames" className={styles.primary}>Games</Link>
-        <Link to="/assassins" className={styles.secondary}>Assassins</Link>
+        <Link to="/assassins" className={styles.secondary}>Characters</Link>
         <Link to="/" className={styles.secondary}>Home</Link>
       </div>
     </section>
