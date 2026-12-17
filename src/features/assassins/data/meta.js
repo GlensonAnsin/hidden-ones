@@ -14,6 +14,23 @@ export const GAME_ORDER = [
   'valhalla',
   'mirage',
   'shadows',
+  'bloodlines',
+  'altairs-chronicles',
+  'discovery',
+  'pirates',
+  'chronicles',
+  'rebellion',
+  'identity',
+  'blade-of-shao-jun',
+  'dynasty',
+  'embers',
+  'awakening',
+  'brahman',
+  'multiplayer',
+  'comics',
+  'novels',
+  'film',
+  'other',
 ]
 
 export const GAME_LABELS = {
@@ -32,6 +49,23 @@ export const GAME_LABELS = {
   valhalla: "Assassin's Creed: Valhalla",
   mirage: "Assassin's Creed: Mirage",
   shadows: "Assassin's Creed: Shadows",
+  bloodlines: "Assassin's Creed: Bloodlines",
+  'altairs-chronicles': "Assassin's Creed: Altaïr's Chronicles",
+  discovery: "Assassin's Creed: Discovery",
+  pirates: "Assassin's Creed Pirates",
+  chronicles: "Assassin's Creed Chronicles",
+  rebellion: "Assassin's Creed: Rebellion",
+  identity: "Assassin's Creed: Identity",
+  'blade-of-shao-jun': "Assassin's Creed: Blade of Shao Jun",
+  dynasty: "Assassin's Creed: Dynasty",
+  embers: "Assassin's Creed: Embers",
+  awakening: "Assassin's Creed: Awakening",
+  brahman: "Assassin's Creed: Brahman",
+  multiplayer: 'Multiplayer',
+  comics: 'Comics',
+  novels: 'Novels',
+  film: '2016 film',
+  other: 'Other media and tie-ins',
 }
 
 export const GAME_SHORT_LABELS = {
@@ -50,10 +84,27 @@ export const GAME_SHORT_LABELS = {
   valhalla: 'Valhalla',
   mirage: 'Mirage',
   shadows: 'Shadows',
+  bloodlines: 'Bloodlines',
+  'altairs-chronicles': "Altaïr's Chronicles",
+  discovery: 'Discovery',
+  pirates: 'Pirates',
+  chronicles: 'Chronicles',
+  rebellion: 'Rebellion',
+  identity: 'Identity',
+  'blade-of-shao-jun': 'Shao Jun',
+  dynasty: 'Dynasty',
+  embers: 'Embers',
+  awakening: 'Awakening',
+  brahman: 'Brahman',
+  multiplayer: 'Multiplayer',
+  comics: 'Comics',
+  novels: 'Novels',
+  film: 'Film',
+  other: 'Other',
 }
 
 export const FACTION_LABELS = {
-  assassins: 'Assassin',
+  assassins: 'Assassins',
   templars: 'Templar',
   allies: 'Ally',
   civilians: 'Civilian',
@@ -61,3 +112,7 @@ export const FACTION_LABELS = {
   'modern-day': 'Modern day',
   other: 'Other',
 }
+
+export const getGameLabel = (game) => GAME_LABELS[game] ?? (game ? String(game) : 'Other')
+
+export const getGameShortLabel = (game) => GAME_SHORT_LABELS[game]

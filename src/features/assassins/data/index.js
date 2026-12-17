@@ -100,6 +100,16 @@ const GAME_BY_SLUG = {
   eivor: 'valhalla',
   basim: 'mirage',
   roshan: 'mirage',
+  darius: 'odyssey',
+  henry: 'syndicate',
+  hope: 'rogue',
+  hytham: 'valhalla',
+  lydia: 'syndicate',
+  liam: 'rogue',
+  niccolo: 'revelations',
+  pierre: 'unity',
+  tahira: 'origins',
+  yusuf: 'revelations',
   yasuke: 'shadows',
   naoe: 'shadows',
 }
@@ -123,7 +133,7 @@ const toEntry = ({ slug, name, game, faction, role, summary }) => ({
   name,
   poster: imageFlags[slug] ? `/characters/${slug}.webp` : undefined,
   hasDetail: true,
-  affiliation: FACTION_LABELS[faction],
+  affiliation: faction === 'assassins' ? undefined : FACTION_LABELS[faction],
   rank: role,
   biography: [{ type: 'paragraph', text: summary }],
   faction,
@@ -131,10 +141,18 @@ const toEntry = ({ slug, name, game, faction, role, summary }) => ({
   compact: true,
 })
 
+const normalise = (name) =>
+  name
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '')
+
 const taken = new Set(handWritten.map(({ slug }) => slug))
+const takenNames = new Set(handWritten.map(({ name }) => normalise(name)))
 const compact = Object.values(import.meta.glob('./characters/*.js', { eager: true }))
   .flatMap((module) => module.default ?? [])
-  .filter((entry) => entry?.slug && entry.name && !taken.has(entry.slug) && taken.add(entry.slug))
+  .filter((entry) => entry?.slug && entry.name && !taken.has(entry.slug) && !takenNames.has(normalise(entry.name)) && taken.add(entry.slug))
   .map(toEntry)
   .sort((a, b) => gameRank(a.game) - gameRank(b.game) || a.name.localeCompare(b.name))
 
