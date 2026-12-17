@@ -1,12 +1,14 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getInitials } from './initials'
 import styles from './PosterCard.module.css'
 
 const PosterCard = ({ to, image, title, subtitle, alt, badge }) => {
+  const [failed, setFailed] = useState(false)
   const content = (
     <>
-      {image ? (
-        <img className={styles.image} src={image} alt={alt} loading="lazy" decoding="async" />
+      {image && !failed ? (
+        <img className={styles.image} src={image} alt={alt} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
       ) : (
         <span className={`${styles.image} ${styles.initials}`} aria-hidden="true">{getInitials(title)}</span>
       )}

@@ -1,10 +1,13 @@
+import { useState } from 'react'
 import { getInitials } from '../PosterCard/initials'
 import styles from './DetailHero.module.css'
 
-const DetailHero = ({ image, alt, title, eyebrow, facts }) => (
+const DetailHero = ({ image, alt, title, eyebrow, facts }) => {
+  const [failed, setFailed] = useState(false)
+  return (
   <header className={styles.hero}>
-    {image ? (
-      <img className={styles.poster} src={image} alt={alt} width="400" height="600" />
+    {image && !failed ? (
+      <img className={styles.poster} src={image} alt={alt} width="400" height="600" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
     ) : (
       <span className={`${styles.poster} ${styles.initials}`} aria-hidden="true">{getInitials(title)}</span>
     )}
@@ -21,6 +24,7 @@ const DetailHero = ({ image, alt, title, eyebrow, facts }) => (
       </dl>
     </div>
   </header>
-)
+  )
+}
 
 export default DetailHero
