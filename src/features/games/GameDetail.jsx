@@ -17,7 +17,7 @@ import Expansions from './components/Expansions'
 import SeriesPosition from './components/SeriesPosition'
 import { assassins } from '../assassins/data'
 import { games } from './data'
-import { ASSASSIN_GAME_KEYS } from './data/assassinKeys'
+import { ASSASSIN_GAME_KEYS, ASSASSIN_GAME_SLUGS } from './data/assassinKeys'
 import styles from './GameDetail.module.css'
 
 const TEXT_SECTIONS = [
@@ -46,7 +46,8 @@ const GameDetail = ({ game }) => {
 
   const gameAssassins = useMemo(() => {
     const key = ASSASSIN_GAME_KEYS[game.slug]
-    return key ? assassins.filter((assassin) => assassin.game === key) : []
+    const slugs = ASSASSIN_GAME_SLUGS[game.slug] ?? []
+    return assassins.filter((assassin) => assassin.game === key || slugs.includes(assassin.slug))
   }, [game.slug])
 
   const sections = useMemo(() => {
