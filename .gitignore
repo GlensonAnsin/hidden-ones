@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 .env
+
+# images you drop in for scripts/import-portraits.mjs
+portraits-inbox/
