@@ -23,6 +23,11 @@
   background: var(--color-surface-2);
 }
 
+.image:is(img) {
+  object-fit: contain;
+  background: #fff;
+}
+
 .initials {
   display: grid;
   place-items: center;

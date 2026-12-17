@@ -4,6 +4,11 @@
   align-items: end;
 }
 
+.poster:is(img) {
+  object-fit: contain;
+  background: #fff;
+}
+
 .poster {
   width: min(100%, 14rem);
   height: auto;
