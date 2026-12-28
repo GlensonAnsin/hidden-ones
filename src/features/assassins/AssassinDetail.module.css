@@ -1,3 +1,9 @@
+.page,
+.layout,
+.single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .page {
   display: grid;
   gap: var(--space-8);
