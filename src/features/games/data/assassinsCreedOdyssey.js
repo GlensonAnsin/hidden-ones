@@ -26,7 +26,6 @@ export default {
   settingInfo: "Ancient Greece, 431 BC",
   protagonist: "Kassandra or Alexios",
   storyOrder: 1,
-  rawgId: "58616",
   trailerId: "s_SJZSAtLBA",
   poster: poster,
   summary: [

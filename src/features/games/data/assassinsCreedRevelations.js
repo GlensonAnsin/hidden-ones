@@ -21,7 +21,6 @@ export default {
   settingInfo: "Constantinople, 1511",
   protagonist: "Ezio Auditore da Firenze, Altaïr Ibn-La'Ahad, Desmond Miles",
   storyOrder: 8,
-  rawgId: "4358",
   trailerId: "753327AMNIM",
   poster: poster,
   summary: [

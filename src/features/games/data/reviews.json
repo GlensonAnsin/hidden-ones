@@ -1,0 +1,865 @@
+{
+ "assassins-creed": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_(video_game)",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 81/100",
+     "X360: 81/100",
+     "PC: 79/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "7.5/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9.5/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "5/5"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-2": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_II",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 91/100",
+     "X360: 90/100",
+     "PC: 86/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "9.2/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "PS3/X360: 9/10",
+     "PC: 8/10"
+    ]
+   },
+   {
+    "name": "Edge",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9.5/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "5/5"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-brotherhood": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed%3A_Brotherhood",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 90/100",
+     "X360: 89/100",
+     "PC: 88/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "10/10"
+    ]
+   },
+   {
+    "name": "Edge",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9.25/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-revelations": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Revelations",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 80/100",
+     "X360: 80/100",
+     "PC: 80/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8.0/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Edge",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.75/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "7.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-3": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_III",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 85/100",
+     "X360: 84/100",
+     "WIIU: 85/100",
+     "PC: 80/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Edge",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9.5/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4/5"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-liberation": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_III%3A_Liberation",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "VITA: 70/100",
+     "PS3: 64/100",
+     "PC: 66/100",
+     "X360: 62/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "7.2/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "6.5/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "7.75/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-black-flag": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_IV%3A_Black_Flag",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 88/100",
+     "WIIU: 86/100",
+     "X360: 86/100",
+     "PS4: 83/100",
+     "PC: 84/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Edge",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.25/10"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "Electronic Gaming Monthly",
+    "scores": [
+     "9.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-freedom-cry": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Freedom_Cry",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS4: 71/100",
+     "X360: 73/100",
+     "XONE: 76/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "7.8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "6/10"
+    ]
+   },
+   {
+    "name": "Electronic Gaming Monthly",
+    "scores": [
+     "8/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-rogue": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Rogue",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PS3: 72/100",
+     "X360: 72/100",
+     "PC: 74/100",
+     "PS4: 71/100",
+     "XONE: 71/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "6.8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "6/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.25/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "2.5/5"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "5.5/10"
+    ]
+   },
+   {
+    "name": "Electronic Gaming Monthly",
+    "scores": [
+     "8.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-unity": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Unity",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "XONE: 72/100",
+     "PC: 70/100",
+     "PS4: 70/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "7.8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "65/100"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "7/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-syndicate": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Syndicate",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "XONE: 78/100",
+     "PS4: 76/100",
+     "PC: 74/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8.2/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "66/100"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "7.5/10"
+    ]
+   },
+   {
+    "name": "Electronic Gaming Monthly",
+    "scores": [
+     "8.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-origins": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Origins",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "XONE: 85/100",
+     "PC: 84/100",
+     "PS4: 81/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "9/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "7/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "5/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "84/100"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "8/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-odyssey": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Odyssey",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "XONE: 87/100",
+     "PC: 86/100",
+     "PS4: 83/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "9.2/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.25/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "5/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "90/100"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-valhalla": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Valhalla",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PC: 82/100",
+     "PS4: 80/100",
+     "PS5: 84/100",
+     "XONE: 82/100",
+     "XSX: 84/100"
+    ]
+   },
+   {
+    "name": "OpenCritic",
+    "scores": [
+     "91% recommend"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "9.25/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4.5/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "92/100"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-mirage": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Mirage",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PC: 76/100",
+     "PS5: 76/100",
+     "XSX/S: 77/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "6/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "77/100"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "7.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-shadows": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Shadows",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "PC: 79/100",
+     "PS5: 81/100",
+     "XSXS: 85/100",
+     "NS2: 80/100"
+    ]
+   },
+   {
+    "name": "OpenCritic",
+    "scores": [
+     "81% recommend"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "8/10"
+    ]
+   },
+   {
+    "name": "Eurogamer",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "Game Informer",
+    "scores": [
+     "8.5/10"
+    ]
+   },
+   {
+    "name": "GamesRadar+",
+    "scores": [
+     "4/5"
+    ]
+   },
+   {
+    "name": "PC Gamer",
+    "scores": [
+     "80/100"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-bloodlines": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed%3A_Bloodlines",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "63/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "6.9/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "5.5/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-ii-discovery": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_II%3A_Discovery",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "DS: 69/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "DS: 8.0/10",
+     "iOS: 7.0/10"
+    ]
+   },
+   {
+    "name": "GameSpot",
+    "scores": [
+     "DS: 7/10"
+    ]
+   },
+   {
+    "name": "TouchArcade",
+    "scores": [
+     "iOS: 4/5"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-identity": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Identity",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "69/100"
+    ]
+   },
+   {
+    "name": "Destructoid",
+    "scores": [
+     "6/10"
+    ]
+   }
+  ]
+ },
+ "assassins-creed-nexus-vr": {
+  "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Nexus_VR",
+  "reviews": [
+   {
+    "name": "Metacritic",
+    "scores": [
+     "78/100"
+    ]
+   },
+   {
+    "name": "IGN",
+    "scores": [
+     "7/10"
+    ]
+   }
+  ]
+ }
+}

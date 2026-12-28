@@ -24,7 +24,6 @@ export default {
   settingInfo: "Colonial America, 1753 onward",
   protagonist: "Connor (Ratonhnhaké:ton), Haytham Kenway, Desmond Miles",
   storyOrder: 13,
-  rawgId: "13305",
   trailerId: "-pUhraVG7Ow",
   poster: poster,
   summary: [

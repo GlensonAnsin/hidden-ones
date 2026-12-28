@@ -6,7 +6,6 @@ A fan site for the Assassin's Creed series: games, assassins and news. React 19,
 
 ```bash
 npm install
-cp .env.example .env   # then fill in your own API keys
 npm run dev
 ```
 
@@ -17,15 +16,10 @@ npm run dev
 | `npm run preview` | serve the production build |
 | `npm run lint` | run ESLint |
 | `npm run news` | refresh the news feed |
+| `npm run reviews` | refresh the critic scores from Wikipedia |
 | `npm run details` | re-index biographies after editing the data |
 
 News comes from gaming site RSS feeds and needs no key. `scripts/fetch-news.mjs` writes them to `public/news.json` before `dev` and `build`, so a deployed site shows the news as of its last build.
-
-## Environment
-
-- `VITE_RAWG_API_KEY`: game ratings from [RAWG](https://rawg.io/apidocs)
-
-Vite exposes these to the browser, so treat them as public and use restricted keys.
 
 ## Deploy
 

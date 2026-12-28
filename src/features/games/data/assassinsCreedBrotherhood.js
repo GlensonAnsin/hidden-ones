@@ -25,7 +25,6 @@ export default {
   settingInfo: "Rome, 1499 onward",
   protagonist: "Ezio Auditore da Firenze, Desmond Miles",
   storyOrder: 7,
-  rawgId: "10064",
   trailerId: "zzNs4-kRLaE",
   poster: poster,
   summary: [

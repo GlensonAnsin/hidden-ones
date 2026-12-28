@@ -25,7 +25,6 @@ export default {
   settingInfo: "Renaissance Italy, 1476 onward",
   protagonist: "Ezio Auditore da Firenze, Desmond Miles",
   storyOrder: 6,
-  rawgId: "28568",
   trailerId: "_xkCPNECud8",
   poster: poster,
   summary: [

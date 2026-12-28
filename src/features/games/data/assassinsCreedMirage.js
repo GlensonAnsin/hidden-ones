@@ -21,7 +21,6 @@ export default {
   settingInfo: "Baghdad, 861",
   protagonist: "Basim Ibn Ishaq",
   storyOrder: 3,
-  rawgId: "845261",
   trailerId: "x55lAlFtXmw",
   poster: poster,
   summary: [

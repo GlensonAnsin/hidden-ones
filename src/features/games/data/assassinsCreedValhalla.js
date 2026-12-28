@@ -26,7 +26,6 @@ export default {
   settingInfo: "Norway and Anglo-Saxon England, 872 onward",
   protagonist: "Eivor",
   storyOrder: 4,
-  rawgId: "437059",
   trailerId: "L0Fr3cS3MtY",
   poster: poster,
   summary: [

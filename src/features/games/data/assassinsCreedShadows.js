@@ -21,7 +21,6 @@ export default {
   settingInfo: "Feudal Japan, 1579 onward",
   protagonist: "Naoe, Yasuke",
   storyOrder: 9,
-  rawgId: null,
   trailerId: "vovkzbtYBC8",
   poster: poster,
   summary: [

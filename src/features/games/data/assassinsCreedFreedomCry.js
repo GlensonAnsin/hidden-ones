@@ -21,7 +21,6 @@ export default {
   settingInfo: "Saint-Domingue, 1735",
   protagonist: "Adéwalé",
   storyOrder: 11,
-  rawgId: "3767",
   trailerId: "6Gu3ifv-7Ck",
   poster: poster,
   summary: [

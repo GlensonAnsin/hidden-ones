@@ -21,7 +21,6 @@ export default {
   settingInfo: "Third Crusade, 1191, the Holy Land (Masyaf, Acre, Damascus, Jerusalem)",
   protagonist: "Altaïr Ibn-La'Ahad, Desmond Miles",
   storyOrder: 5,
-  rawgId: "4729",
   trailerId: "RjQ6ZtyXoA0",
   poster: poster,
   summary: [

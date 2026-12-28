@@ -6,17 +6,17 @@ import SectionNav from '../../components/SectionNav/SectionNav'
 import ContentSection from '../../components/ContentSection/ContentSection'
 import ContentBlocks from '../../components/ContentBlocks/ContentBlocks'
 import Trailer from '../../components/Trailer/Trailer'
-import RatingBars from '../../components/RatingBars/RatingBars'
+import CriticScores from '../../components/CriticScores/CriticScores'
 import Lightbox from '../../components/Lightbox/Lightbox'
 import PrevNext from '../../components/PrevNext/PrevNext'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
-import { useGameRatings } from './useGameRatings'
 import ShareButton from '../../components/ShareButton/ShareButton'
 import GameAssassins from './components/GameAssassins'
 import Expansions from './components/Expansions'
 import SeriesPosition from './components/SeriesPosition'
 import { assassinsIn, templarsIn } from '../links'
 import { games } from './data'
+import reviews from './data/reviews.json'
 import styles from './GameDetail.module.css'
 
 const TEXT_SECTIONS = [
@@ -41,7 +41,6 @@ const toLink = ({ slug, title }) => ({ slug, title })
 const GameDetail = ({ game }) => {
   const [lightboxIndex, setLightboxIndex] = useState(null)
   const thumbnails = useRef([])
-  const { ratings, loading, error } = useGameRatings(game.rawgId)
 
   const gameAssassins = useMemo(() => assassinsIn(game), [game])
   const gameTemplars = useMemo(() => templarsIn(game), [game])
@@ -154,7 +153,7 @@ const GameDetail = ({ game }) => {
               </ContentSection>
             )}
             <ContentSection id="reviews" title="Reviews">
-              <RatingBars ratings={ratings} available={Boolean(game.rawgId)} loading={loading} error={error} />
+              <CriticScores data={reviews[game.slug]} />
             </ContentSection>
             <PrevNext
               prev={prev && toLink(prev)}

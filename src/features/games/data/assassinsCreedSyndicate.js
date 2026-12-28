@@ -24,7 +24,6 @@ export default {
   settingInfo: "Victorian London, 1868",
   protagonist: "Jacob Frye, Evie Frye",
   storyOrder: 16,
-  rawgId: "42895",
   trailerId: "WTBbwgsyxvg",
   poster: poster,
   summary: [

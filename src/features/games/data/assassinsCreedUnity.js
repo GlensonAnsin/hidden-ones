@@ -24,7 +24,6 @@ export default {
   settingInfo: "Paris during the French Revolution, 1789 onward",
   protagonist: "Arno Dorian",
   storyOrder: 15,
-  rawgId: "8146",
   trailerId: "xzCEdSKMkdU",
   poster: poster,
   summary: [

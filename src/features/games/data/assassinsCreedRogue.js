@@ -21,7 +21,6 @@ export default {
   settingInfo: "North Atlantic and colonial America, 1752 onward",
   protagonist: "Shay Patrick Cormac",
   storyOrder: 12,
-  rawgId: "17545",
   trailerId: "RDeyI31pG8A",
   poster: poster,
   summary: [

@@ -25,7 +25,6 @@ export default {
   settingInfo: "Ptolemaic Egypt, 49 BC",
   protagonist: "Bayek of Siwa",
   storyOrder: 2,
-  rawgId: "28153",
   trailerId: "kGq7ZCth7QY",
   poster: poster,
   summary: [

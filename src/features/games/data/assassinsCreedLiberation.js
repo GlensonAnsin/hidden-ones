@@ -21,7 +21,6 @@ export default {
   settingInfo: "New Orleans and Louisiana, 1765 onward",
   protagonist: "Aveline de Grandpré",
   storyOrder: 14,
-  rawgId: "4209",
   trailerId: "zfpfhztOBVI",
   poster: poster,
   summary: [

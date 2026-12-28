@@ -21,7 +21,6 @@ export default {
   settingInfo: "The Caribbean, 1715 onward",
   protagonist: "Edward Kenway",
   storyOrder: 10,
-  rawgId: "3841",
   trailerId: "OwVe4ZNeQZk",
   poster: poster,
   summary: [
