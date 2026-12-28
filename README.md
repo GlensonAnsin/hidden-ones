@@ -29,7 +29,11 @@ Vite exposes these to the browser, so treat them as public and use restricted ke
 
 ## Deploy
 
-`.github/workflows/deploy.yml` publishes to GitHub Pages on every push to `main` and every six hours, which refreshes the news. In the repository settings set **Pages > Source** to **GitHub Actions**, and add `VITE_RAWG_API_KEY` as an Actions secret for game ratings.
+The site is served by nginx from `dist/` in a clone of this repository. After pushing, run `sh scripts/deploy.sh` in that clone. A cron job there refreshes the news every six hours:
+
+```
+node scripts/fetch-news.mjs && cp public/news.json dist/news.json
+```
 
 ## Structure
 
