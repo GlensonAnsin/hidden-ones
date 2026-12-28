@@ -1,13 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import NavSearch from '../../features/search/NavSearch'
 import styles from './Navbar.module.css'
 
 const links = [
   { to: '/', label: 'Home' },
   { to: '/acgames', label: 'AC Games' },
   { to: '/assassins', label: 'Assassins' },
+  { to: '/templars', label: 'Templars' },
+  { to: '/timeline', label: 'Timeline' },
   { to: '/news', label: 'News' },
-  { to: '/contactdev', label: 'Contact' },
 ]
 
 const Navbar = () => {
@@ -32,6 +34,7 @@ const Navbar = () => {
         <Link to="/" className={styles.logo} onClick={() => setOpen(false)}>
           Hidden <span>Ones</span>
         </Link>
+        <NavSearch />
         <button
           ref={toggleRef}
           type="button"

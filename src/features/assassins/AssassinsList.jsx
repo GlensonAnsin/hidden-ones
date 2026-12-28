@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import PageLayout from '../../components/PageLayout/PageLayout'
 import PageHeader from '../../components/PageHeader/PageHeader'
 import SearchField from '../../components/SearchField/SearchField'
@@ -9,9 +10,18 @@ import { GAME_LABELS, GAME_ORDER, getGameShortLabel } from './data/meta'
 import styles from '../../components/CatalogGrid/CatalogPage.module.css'
 
 const PAGE_SIZE = 60
-const gameOptions = GAME_ORDER.filter((key) => GAME_LABELS[key]).map((key) => ({ value: key, label: GAME_LABELS[key] }))
+const assassinCopy = {
+  pageTitle: 'Assassins',
+  description: "Meet the assassins of the Assassin's Creed series, across the games, spin-offs and other media.",
+  eyebrow: 'The Brotherhood',
+  title: "Meet the assassins of Assassin's Creed",
+  intro: 'Every assassin from across the series. Filter by the game they appear in, then pick one to read their story.',
+  noun: 'assassins',
+}
 
-const AssassinsList = ({ assassins }) => {
+const AssassinsList = ({ assassins, basePath = '/assassins', copy = assassinCopy }) => {
+  const navigate = useNavigate()
+  const gameOptions = GAME_ORDER.filter((key) => assassins.some((assassin) => assassin.game === key)).map((key) => ({ value: key, label: GAME_LABELS[key] }))
   const [query, setQuery] = useState('')
   const [game, setGame] = useState('')
   const [paging, setPaging] = useState({ key: '', count: PAGE_SIZE })
@@ -44,17 +54,19 @@ const AssassinsList = ({ assassins }) => {
     setGame('')
   }
 
+  const openRandom = () => {
+    const pool = visible.length ? visible : assassins
+    navigate(`${basePath}/${pool[Math.floor(Math.random() * pool.length)].slug}`)
+  }
+
   return (
-    <PageLayout title="Assassins" description="Meet the assassins of the Assassin's Creed series, across the games, spin-offs and other media.">
+    <PageLayout title={copy.pageTitle} description={copy.description}>
       <div className={styles.page}>
-        <PageHeader
-          eyebrow="The Brotherhood"
-          title={<>Meet the assassins of Assassin&apos;s Creed</>}
-          intro="Every assassin from across the series. Filter by the game they appear in, then pick one to read their story."
-        />
+        <PageHeader eyebrow={copy.eyebrow} title={copy.title} intro={copy.intro} />
         <div className={styles.controls}>
-          <SearchField value={query} onChange={setQuery} label="Search assassins by name" resultCount={visible.length} />
+          <SearchField value={query} onChange={setQuery} label={`Search ${copy.noun} by name`} resultCount={visible.length} />
           <SelectField label="Appears in" value={game} onChange={setGame} options={gameOptions} />
+          <button type="button" className={styles.random} onClick={openRandom}>Surprise me</button>
         </div>
         {visible.length > 0 ? (
           <>
@@ -64,7 +76,7 @@ const AssassinsList = ({ assassins }) => {
                 <PosterCard
                 whole
                   key={assassin.slug}
-                  to={assassin.hasDetail ? `/assassins/${assassin.slug}` : undefined}
+                  to={assassin.hasDetail ? `${basePath}/${assassin.slug}` : undefined}
                   image={assassin.cardPoster ?? assassin.poster}
                   alt={`Portrait of ${assassin.cardName ?? assassin.name}`}
                   title={assassin.cardName ?? assassin.name}
@@ -75,7 +87,7 @@ const AssassinsList = ({ assassins }) => {
             </div>
             <div className={styles.more}>
               <p role="status" className={styles.moreProgress}>
-                Showing {shown.length} of {visible.length} assassins
+                Showing {shown.length} of {visible.length} {copy.noun}
               </p>
               {shown.length < visible.length && (
                 <button
@@ -90,7 +102,7 @@ const AssassinsList = ({ assassins }) => {
           </>
         ) : (
           <div className={styles.empty}>
-            <p>No assassins match your filters.</p>
+            <p>No {copy.noun} match your filters.</p>
             <button type="button" className={styles.clear} onClick={clearFilters}>Clear filters</button>
           </div>
         )}

@@ -25,5 +25,8 @@ dist-ssr
 
 .env
 
+# written by scripts/fetch-news.mjs
+public/news.json
+
 # images you drop in for scripts/import-portraits.mjs
 portraits-inbox/

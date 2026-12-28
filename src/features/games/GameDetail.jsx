@@ -15,9 +15,8 @@ import ShareButton from '../../components/ShareButton/ShareButton'
 import GameAssassins from './components/GameAssassins'
 import Expansions from './components/Expansions'
 import SeriesPosition from './components/SeriesPosition'
-import { assassins } from '../assassins/data'
+import { assassinsIn, templarsIn } from '../links'
 import { games } from './data'
-import { ASSASSIN_GAME_KEYS, ASSASSIN_GAME_SLUGS } from './data/assassinKeys'
 import styles from './GameDetail.module.css'
 
 const TEXT_SECTIONS = [
@@ -44,11 +43,8 @@ const GameDetail = ({ game }) => {
   const thumbnails = useRef([])
   const { ratings, loading, error } = useGameRatings(game.rawgId)
 
-  const gameAssassins = useMemo(() => {
-    const key = ASSASSIN_GAME_KEYS[game.slug]
-    const slugs = ASSASSIN_GAME_SLUGS[game.slug] ?? []
-    return assassins.filter((assassin) => assassin.game === key || slugs.includes(assassin.slug))
-  }, [game.slug])
+  const gameAssassins = useMemo(() => assassinsIn(game), [game])
+  const gameTemplars = useMemo(() => templarsIn(game), [game])
 
   const sections = useMemo(() => {
     const list = [{ id: 'overview', label: 'Overview' }]
@@ -57,11 +53,12 @@ const GameDetail = ({ game }) => {
       if (game[key]?.length) list.push({ id, label })
     })
     if (gameAssassins.length) list.push({ id: 'assassins', label: 'Assassins' })
+    if (gameTemplars.length) list.push({ id: 'templars', label: 'Templars' })
     if (game.expansions?.length) list.push({ id: 'expansions', label: 'Expansions' })
     if (game.gallery?.length) list.push({ id: 'gallery', label: 'Gallery' })
     list.push({ id: 'reviews', label: 'Reviews' })
     return list
-  }, [game, gameAssassins])
+  }, [game, gameAssassins, gameTemplars])
   const ids = useMemo(() => sections.map((section) => section.id), [sections])
   const activeId = useScrollSpy(ids)
 
@@ -125,6 +122,11 @@ const GameDetail = ({ game }) => {
             {gameAssassins.length > 0 && (
               <ContentSection id="assassins" title="Assassins in this game">
                 <GameAssassins assassins={gameAssassins} />
+              </ContentSection>
+            )}
+            {gameTemplars.length > 0 && (
+              <ContentSection id="templars" title="Templars and their forerunners">
+                <GameAssassins assassins={gameTemplars} basePath="/templars" />
               </ContentSection>
             )}
             {game.expansions?.length > 0 && (

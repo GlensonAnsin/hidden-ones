@@ -14,6 +14,7 @@ for (const file of fs.readdirSync(dataDir).filter((f) => f.endsWith('.js'))) {
   entries.push(...(await import(pathToFileURL(path.resolve(dataDir, file)).href)).default)
 }
 const urls = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : {}
+entries.push(...(await import(pathToFileURL(path.resolve('src/features/templars/roster.js')).href)).default)
 const todo = entries.filter((e) => e.wiki && !(e.slug in urls))
 console.log(`${todo.length} characters to look up`)
 

@@ -6,7 +6,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 
 export default [
   { ignores: ['dist', '.snapshot', '.superpowers', 'portraits-inbox'] },
-  { files: ['scripts/**/*.mjs'], languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: globals.node } },
+  { files: ['scripts/**/*.mjs', 'vite.config.js'], languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: globals.node } },
   js.configs.recommended,
   react.configs.flat.recommended,
   react.configs.flat['jsx-runtime'],
@@ -24,7 +24,7 @@ export default [
     rules: {
       'react/jsx-no-target-blank': 'off',
       'react/prop-types': 'off',
-      'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
+      'react-refresh/only-export-components': ['warn', { allowConstantExport: true, allowExportNames: ['loader'] }],
     },
   },
 ]

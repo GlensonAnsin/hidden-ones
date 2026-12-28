@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { fetchAssassinsCreedNews } from '../../services/newsApi'
+import { fetchAssassinsCreedNews } from '../../services/news'
 
 export function useNews() {
   const [state, setState] = useState({ articles: [], loading: true, error: null, attempt: 0 })

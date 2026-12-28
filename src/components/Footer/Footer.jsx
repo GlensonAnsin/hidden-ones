@@ -5,8 +5,10 @@ const links = [
   { to: '/', label: 'Home' },
   { to: '/acgames', label: 'AC Games' },
   { to: '/assassins', label: 'Assassins' },
+  { to: '/templars', label: 'Templars' },
+  { to: '/timeline', label: 'Timeline' },
+  { to: '/compare', label: 'Compare' },
   { to: '/news', label: 'News' },
-  { to: '/contactdev', label: 'Contact' },
 ]
 
 const Footer = () => (

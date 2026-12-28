@@ -28,3 +28,8 @@
     gap: var(--space-8);
   }
 }
+
+.compare {
+  justify-self: start;
+  color: var(--color-accent-text);
+}

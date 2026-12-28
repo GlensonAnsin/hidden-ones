@@ -4,7 +4,7 @@ import styles from './GameAssassins.module.css'
 
 const INITIAL = 12
 
-const GameAssassins = ({ assassins }) => {
+const GameAssassins = ({ assassins, basePath = '/assassins' }) => {
   const [expanded, setExpanded] = useState(false)
   const shown = expanded ? assassins : assassins.slice(0, INITIAL)
 
@@ -15,7 +15,7 @@ const GameAssassins = ({ assassins }) => {
             <PosterCard
               key={assassin.slug}
               whole
-              to={`/assassins/${assassin.slug}`}
+              to={`${basePath}/${assassin.slug}`}
               image={assassin.cardPoster ?? assassin.poster}
               alt={`Portrait of ${assassin.name}`}
               title={assassin.name}

@@ -2,15 +2,7 @@ import { GAME_ORDER } from './meta'
 import imageFlags from './characters/images.json'
 import core from './characters/core'
 import portraits from './portraits'
-import baseDetails from './details'
 import imageUrls from './characters/image-urls.json'
-
-const generatedDetails = Object.assign(
-  {},
-  ...Object.values(import.meta.glob('./details-gen/*.js', { eager: true })).map((module) => module.default),
-)
-
-const details = { ...generatedDetails, ...baseDetails }
 
 const coreSlugs = new Set(core.map(({ slug }) => slug))
 
@@ -22,16 +14,12 @@ const gameRank = (game) => {
 const toEntry = ({ slug, name, game, role, summary }) => ({
   slug,
   name,
-  poster: portraits[slug]?.poster ?? (imageFlags[slug] ? `/characters/${slug}.webp` : imageUrls[slug] ?? undefined),
+  poster: portraits[slug]?.poster ?? (imageFlags[slug] ? `${import.meta.env.BASE_URL}characters/${slug}.webp` : imageUrls[slug] ?? undefined),
   cardPoster: portraits[slug]?.card,
   hasDetail: true,
-  born: details[slug]?.born,
-  died: details[slug]?.died,
-  affiliation: details[slug]?.affiliation,
-  rank: details[slug]?.rank ?? role,
-  biography: details[slug]?.biography ?? [{ type: 'paragraph', text: summary }],
+  rank: role,
+  biography: [{ type: 'paragraph', text: summary }],
   faction: 'assassins',
-  compact: !details[slug],
   game,
 })
 

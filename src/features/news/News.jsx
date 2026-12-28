@@ -54,8 +54,6 @@ const SkeletonCard = () => (
 
 const News = () => {
   const { articles, loading, error, reload } = useNews()
-  const visible = articles.filter((article) => article.title !== '[Removed]')
-  const missingKey = !import.meta.env.VITE_NEWS_API_KEY
 
   let content
   if (loading) {
@@ -70,13 +68,12 @@ const News = () => {
     content = (
       <div className={pageStyles.empty} role="alert">
         <p>{error.message}</p>
-        {missingKey && <p>News needs an API key. See the README.</p>}
         <button type="button" className={pageStyles.clear} onClick={reload}>
           Try again
         </button>
       </div>
     )
-  } else if (visible.length === 0) {
+  } else if (articles.length === 0) {
     content = (
       <div className={pageStyles.empty}>
         <p>No news articles found right now. Check back soon.</p>
@@ -85,7 +82,7 @@ const News = () => {
   } else {
     content = (
       <ul className={styles.grid}>
-        {visible.map((article) => (
+        {articles.map((article) => (
           <ArticleCard key={article.url} article={article} />
         ))}
       </ul>

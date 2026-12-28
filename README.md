@@ -16,15 +16,20 @@ npm run dev
 | `npm run build` | production build into `dist/` |
 | `npm run preview` | serve the production build |
 | `npm run lint` | run ESLint |
+| `npm run news` | refresh the news feed |
+| `npm run details` | re-index biographies after editing the data |
+
+News comes from gaming site RSS feeds and needs no key. `scripts/fetch-news.mjs` writes them to `public/news.json` before `dev` and `build`, so a deployed site shows the news as of its last build.
 
 ## Environment
 
 - `VITE_RAWG_API_KEY`: game ratings from [RAWG](https://rawg.io/apidocs)
-- `VITE_NEWS_API_KEY`: articles from [NewsAPI](https://newsapi.org)
-- `VITE_CONTACT_EMAIL`: optional, email address shown on the Contact page
-- `VITE_CONTACT_GITHUB`: optional, GitHub username or profile URL shown on the Contact page
 
 Vite exposes these to the browser, so treat them as public and use restricted keys.
+
+## Deploy
+
+`.github/workflows/deploy.yml` publishes to GitHub Pages on every push to `main` and every six hours, which refreshes the news. In the repository settings set **Pages > Source** to **GitHub Actions**, and add `VITE_RAWG_API_KEY` as an Actions secret for game ratings.
 
 ## Structure
 
@@ -33,7 +38,7 @@ src/
   app/          router setup (createBrowserRouter) and the lazy route table
   pages/        one small component per route, loaded on demand
   components/   shared UI (Navbar, Footer, PageLayout, PosterCard, Lightbox, ...)
-  features/     games, assassins, home, news, contact: components, styles and data
+  features/     games, assassins, home, news: components, styles and data
   hooks/        shared hooks
   services/     API clients
   styles/       design tokens and base styles
